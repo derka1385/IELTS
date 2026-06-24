@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Band 7 · Studio de révision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root{
+  --paper:#f6f3ec; --paper2:#efeae0; --surface:#ffffff; --ink:#21303a; --ink2:#54636d; --line:#e3ddd1;
+  --brand:#235a5f; --brand-d:#1b4549; --ring:#2f7d83;
+  --c-plan:#235a5f; --c-read:#3a539b; --c-listen:#1f7a6b; --c-write:#b5652e; --c-speak:#8a4078; --c-gram:#4e6173; --c-lex:#9a6a2e;
+  --c-read-bg:#eef1f9; --c-listen-bg:#e8f5f1; --c-write-bg:#fbefe3; --c-speak-bg:#f6ecf3; --c-gram-bg:#eef1f4; --c-lex-bg:#f7f0e2; --c-plan-bg:#e7f0ef;
+  --b6:#b0471d; --b7:#1d7a4c; --b6bg:#fbeae0; --b7bg:#e7f4ec; --b6line:#eecbb6; --b7line:#bbddc7;
+  --good:#1d7a4c; --bad:#c23b22;
+  --serif:'Crimson Pro',Georgia,serif; --sans:'Atkinson Hyperlegible',-apple-system,system-ui,sans-serif;
+  --r:14px; --r-s:10px; --shadow:0 1px 2px rgba(33,48,58,.05),0 6px 20px rgba(33,48,58,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.2;color:var(--ink);margin:0}
+p{margin:.5em 0}
+a{color:var(--brand)}
+::selection{background:#d4e6e4}
+
+header.top{position:sticky;top:0;z-index:50;background:rgba(246,243,236,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:11px;flex:1;min-width:0}
+.logo .mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--brand-d));display:grid;place-items:center;color:#fff;flex:0 0 auto;box-shadow:var(--shadow)}
+.logo b{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:.2px;display:block;line-height:1.1}
+.logo span{font-size:12.5px;color:var(--ink2)}
+.ring-wrap{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.ring-wrap .pct{font-family:var(--serif);font-weight:700;font-size:15px;color:var(--brand)}
+.ring-wrap .lbl{font-size:11px;color:var(--ink2);line-height:1.1}
+.ring{width:44px;height:44px}
+.ring circle{fill:none;stroke-width:6;stroke-linecap:round}
+.ring .bg{stroke:var(--line)}
+.ring .fg{stroke:var(--brand);transition:stroke-dashoffset .6s ease}
+
+nav.tabs{max-width:1080px;margin:0 auto;padding:0 14px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-family:var(--sans);font-weight:700;font-size:14px;color:var(--ink2);cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,color .18s,background .18s,border-color .18s;white-space:nowrap}
+.tab svg{width:17px;height:17px}
+.tab:hover{color:var(--ink);box-shadow:var(--shadow)}
+.tab:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.tab[aria-selected="true"]{color:#fff;border-color:transparent}
+.tab[data-c="plan"][aria-selected="true"]{background:var(--c-plan)}
+.tab[data-c="read"][aria-selected="true"]{background:var(--c-read)}
+.tab[data-c="listen"][aria-selected="true"]{background:var(--c-listen)}
+.tab[data-c="write"][aria-selected="true"]{background:var(--c-write)}
+.tab[data-c="speak"][aria-selected="true"]{background:var(--c-speak)}
+.tab[data-c="gram"][aria-selected="true"]{background:var(--c-gram)}
+.tab[data-c="lex"][aria-selected="true"]{background:var(--c-lex)}
+
+main{max-width:1080px;margin:0 auto;padding:26px 22px 120px}
+.panel{display:none;animation:fade .35s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.section-head{display:flex;align-items:flex-start;gap:14px;margin:8px 0 18px}
+.section-head .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;color:#fff}
+.section-head h2{font-size:30px}
+.section-head .sub{color:var(--ink2);font-size:15px;margin-top:2px}
+h3{font-size:22px;margin:30px 0 6px;display:flex;align-items:center;gap:9px}
+h3 .dot{width:10px;height:10px;border-radius:3px;flex:0 0 auto}
+h4{font-size:17px;margin:18px 0 4px}
+.lead{font-size:17px;color:var(--ink2)}
+ul,ol{margin:.5em 0;padding-left:1.3em}
+li{margin:4px 0}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.84em;background:var(--paper2);padding:1px 6px;border-radius:5px}
+.dot.write{background:var(--c-write)} .dot.speak{background:var(--c-speak)} .dot.gram{background:var(--c-gram)} .dot.read{background:var(--c-read)} .dot.listen{background:var(--c-listen)} .dot.lex{background:var(--c-lex)} .dot.plan{background:var(--c-plan)}
+
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow)}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;text-align:center;box-shadow:var(--shadow)}
+.stat b{font-family:var(--serif);font-size:32px;display:block;line-height:1;color:var(--brand)}
+.stat span{font-size:13px;color:var(--ink2)}
+
+.tip{border-radius:var(--r);padding:14px 16px 14px 46px;position:relative;margin:14px 0;font-size:15px;background:var(--c-lex-bg);border:1px solid #ecdcc0}
+.tip::before{content:"";position:absolute;left:14px;top:15px;width:20px;height:20px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239a6a2e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V18h6v-1.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z'/%3E%3C/svg%3E")}
+.tip b{color:#7d5316}
+.note{background:var(--paper2);border-left:4px solid var(--brand);border-radius:0 var(--r-s) var(--r-s) 0;padding:12px 16px;margin:14px 0;font-size:15px}
+
+.prompt{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c-write);border-radius:0 var(--r-s) var(--r-s) 0;padding:12px 15px;margin:10px 0;font-size:15.5px;box-shadow:var(--shadow)}
+.prompt .n{font-family:var(--serif);font-weight:700;color:var(--c-write);margin-right:4px}
+.badge{display:inline-block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;padding:3px 9px;border-radius:6px;vertical-align:middle}
+.badge.t-op{background:#e9eef9;color:#33478a} .badge.t-di{background:#e7f4ef;color:#1a6a55} .badge.t-ad{background:#fbeede;color:#9c5a23} .badge.t-pb{background:#f5ebf2;color:#7c3a6b} .badge.t-tw{background:#eceff2;color:#46586a}
+.badge.r-f{background:#e9eef9;color:#33478a} .badge.r-s{background:#fbeede;color:#9c5a23} .badge.r-i{background:#e7f4ef;color:#1a6a55}
+
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:560px){.vs{grid-template-columns:1fr}}
+.b6,.b7{border-radius:var(--r-s);padding:13px 15px;font-size:14.5px}
+.b6{background:var(--b6bg);border:1px solid var(--b6line)} .b7{background:var(--b7bg);border:1px solid var(--b7line)}
+.b6 .h,.b7 .h{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1px;display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.b6 .h{color:var(--b6)} .b7 .h{color:var(--b7)}
+.b6 .h::before{content:"✕";font-weight:700} .b7 .h::before{content:"✓";font-weight:700}
+
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px;margin:14px 0}
+.flip{cursor:pointer;border:0;background:none;padding:0;text-align:left;font-family:inherit;display:block;width:100%}
+.flip:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:var(--r)}
+.flip-in{position:relative;min-height:128px;display:block}
+.flip-face{border-radius:var(--r);padding:14px 15px;min-height:128px;box-shadow:var(--shadow);flex-direction:column;justify-content:center}
+.flip-front{display:flex;background:var(--surface);border:1px solid var(--line)}
+.flip-back{display:none;background:linear-gradient(150deg,#f3f8f6,#eaf3f0);border:1px solid var(--b7line);font-size:14px}
+.flip[aria-pressed="true"] .flip-front{display:none}
+.flip[aria-pressed="true"] .flip-back{display:flex;animation:fade .25s ease}
+.flip-front .cat{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--c-lex);margin-bottom:5px}
+.flip-front .q{font-size:16px;font-weight:700}
+.flip-front .hint{margin-top:auto;font-size:11.5px;color:var(--ink2);display:flex;align-items:center;gap:5px}
+.flip-back .a{font-weight:700;color:var(--b7)}
+
+.reveal-btn{display:inline-flex;align-items:center;gap:7px;background:var(--paper2);border:1px solid var(--line);color:var(--brand);font-family:var(--sans);font-weight:700;font-size:13.5px;padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .18s,transform .12s;margin-top:8px}
+.reveal-btn:hover{background:#e6ded0}
+.reveal-btn:active{transform:scale(.97)}
+.reveal-btn:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.reveal-btn .chev{transition:transform .25s}
+.reveal-btn[aria-expanded="true"] .chev{transform:rotate(90deg)}
+.reveal-body{display:none;margin-top:10px;padding:14px 16px;background:var(--b7bg);border:1px solid var(--b7line);border-radius:var(--r-s);font-size:14.5px;animation:fade .3s ease}
+.reveal-body.open{display:block}
+.corr{color:var(--b7);font-weight:700} .wrong{color:var(--b6);text-decoration:line-through;text-decoration-color:#d6a88f}
+
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin:14px 0;box-shadow:var(--shadow)}
+.quiz .q{font-weight:700;font-size:16px;margin-bottom:10px}
+.quiz .q .tagq{font-size:11px;color:var(--ink2);font-weight:700;text-transform:uppercase;letter-spacing:.6px;display:block;margin-bottom:4px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r-s);padding:11px 14px;font-family:var(--sans);font-size:15px;color:var(--ink);cursor:pointer;transition:border-color .18s,background .18s,transform .1s}
+.opt:hover{border-color:var(--ring)}
+.opt:active{transform:scale(.99)}
+.opt:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.opt .mk{width:24px;height:24px;border-radius:7px;border:1.5px solid var(--line);flex:0 0 auto;display:grid;place-items:center;font-weight:700;color:var(--ink2);font-size:13px}
+.opt.correct{border-color:var(--good);background:var(--b7bg)} .opt.correct .mk{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--b6bg)} .opt.wrong .mk{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.explain{display:none;margin-top:11px;padding:12px 14px;border-radius:var(--r-s);background:var(--paper2);font-size:14px;border-left:3px solid var(--brand)}
+.explain.show{display:block;animation:fade .3s}
+
+.flow{display:flex;flex-direction:column;gap:0;margin:16px 0}
+.flow .step{position:relative;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:13px 16px 13px 56px;box-shadow:var(--shadow)}
+.flow .step .badge-n{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:700;font-family:var(--serif);font-size:16px}
+.flow .arrow{align-self:center;width:2px;height:18px;background:var(--line);position:relative}
+.flow .arrow::after{content:"";position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--line)}
+.flow .step .t{font-weight:700;font-size:15.5px} .flow .step .d{font-size:13.5px;color:var(--ink2)}
+.flow.hl .step.key{border-color:var(--b7);background:var(--b7bg)}
+.flow.hl .step.key .badge-n{background:var(--b7)}
+
+.pree{display:flex;flex-direction:column;gap:6px;margin:14px 0}
+.pree .bar{display:flex;align-items:center;gap:12px;border-radius:var(--r-s);padding:11px 15px;color:#fff;font-weight:700}
+.pree .bar .k{font-family:var(--serif);font-size:22px;width:24px;flex:0 0 auto}
+.pree .bar .x{font-weight:400;font-size:14px;opacity:.95}
+
+.tree{margin:16px 0}
+.tree .root{background:var(--c-read);color:#fff;border-radius:var(--r);padding:12px 16px;font-weight:700;text-align:center}
+.tree .branches{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+@media(max-width:560px){.tree .branches{grid-template-columns:1fr}}
+.tree .leaf{border-radius:var(--r);padding:12px 14px;border:1.5px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+.tree .leaf .cond{font-size:13px;color:var(--ink2)}
+.tree .leaf .out{font-weight:700;font-family:var(--serif);font-size:18px;margin-top:4px}
+.tree .leaf.t .out{color:var(--good)} .tree .leaf.f .out{color:var(--bad)} .tree .leaf.n .out{color:#9c5a23}
+
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:560px){.twin{grid-template-columns:1fr}}
+.twin .col{border-radius:var(--r);padding:15px 17px;box-shadow:var(--shadow)}
+.twin .col h4{margin-top:0;display:flex;align-items:center;gap:8px}
+.twin .skim{background:#eef1f9;border:1px solid #cdd8ef} .twin .scan{background:#e8f5f1;border:1px solid #c2e2d8}
+.twin .do{background:var(--b7bg);border:1px solid var(--b7line)} .twin .dont{background:var(--b6bg);border:1px solid var(--b6line)}
+
+.essay{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);font-size:16px;line-height:1.75}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.legend span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:7px}
+mark{padding:1px 3px;border-radius:4px;font-style:normal}
+.m-thesis{background:#d9e4f7} .m-topic{background:#cfe9e0} .m-ex{background:#fbe5cd} .m-link{background:#ece1f0} .m-cx{background:#e3e8ec;border-bottom:2px solid #8a9aa8} .m-hedge{background:#f7e9c9} .m-over{background:#cfe9e0;border-bottom:2px solid #1f7a6b}
+.lg-thesis{background:#d9e4f7;color:#33478a} .lg-topic{background:#cfe9e0;color:#1a6a55} .lg-ex{background:#fbe5cd;color:#9c5a23} .lg-link{background:#ece1f0;color:#7c3a6b} .lg-cx{background:#e3e8ec;color:#46586a} .lg-hedge{background:#f7e9c9;color:#7d5316} .lg-over{background:#cfe9e0;color:#1a6a55}
+
+.timeline{display:flex;gap:0;margin:16px 0;overflow-x:auto;padding-bottom:6px}
+.timeline .stop{flex:1;min-width:150px;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:13px 15px;position:relative;box-shadow:var(--shadow)}
+.timeline .stop:not(:last-child){margin-right:26px}
+.timeline .stop:not(:last-child)::after{content:"→";position:absolute;right:-22px;top:50%;transform:translateY(-50%);color:var(--ink2);font-weight:700}
+.timeline .stop .tt{font-weight:700;font-size:14.5px} .timeline .stop .dd{font-size:12.5px;color:var(--ink2)} .timeline .stop .time{font-size:11px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.5px}
+
+.todo{display:flex;align-items:flex-start;gap:11px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:11px 14px;margin:8px 0;box-shadow:var(--shadow);cursor:pointer;transition:border-color .18s}
+.todo:hover{border-color:var(--ring)}
+.todo input{position:absolute;opacity:0;width:0;height:0}
+.todo .box{width:24px;height:24px;border-radius:7px;border:2px solid var(--line);flex:0 0 auto;display:grid;place-items:center;transition:background .18s,border-color .18s;margin-top:1px}
+.todo .box svg{width:15px;height:15px;stroke:#fff;opacity:0;transform:scale(.5);transition:.18s}
+.todo input:checked + .box{background:var(--brand);border-color:var(--brand)}
+.todo input:checked + .box svg{opacity:1;transform:scale(1)}
+.todo input:focus-visible + .box{outline:3px solid var(--ring);outline-offset:2px}
+.todo .txt{font-size:14.5px} .todo input:checked ~ .txt{color:var(--ink2);text-decoration:line-through}
+.todo .meta{font-size:12px;color:var(--ink2);font-weight:700}
+
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;background:var(--surface);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--brand);color:#fff;font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.3px}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:#faf8f3}
+.kbd{font-size:11.5px;font-weight:700;background:var(--paper2);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+.divider{height:1px;background:var(--line);margin:34px 0;border:0}
+
+/* sub-tabs (Writing) */
+.subtabs{display:flex;gap:8px;margin:6px 0 18px;flex-wrap:wrap}
+.subtab{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;font-family:var(--sans);font-weight:700;font-size:15px;color:var(--ink2);cursor:pointer;transition:.18s;box-shadow:var(--shadow)}
+.subtab:hover{color:var(--ink)}
+.subtab[aria-selected="true"]{background:var(--c-write);color:#fff;border-color:transparent}
+.subtab:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.subtab .pin{font-family:var(--serif);font-size:13px;font-weight:700;padding:0 7px;border-radius:6px;background:rgba(0,0,0,.08)}
+.subtab[aria-selected="true"] .pin{background:rgba(255,255,255,.22)}
+.subpanel{display:none}.subpanel.active{display:block;animation:fade .3s}
+
+/* lessons (Cours) */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.toc a{font-size:13px;font-weight:700;text-decoration:none;color:var(--c-gram);background:var(--c-gram-bg);border:1px solid #d4dbe1;padding:6px 12px;border-radius:999px;transition:.15s}
+.toc a:hover{background:var(--c-gram);color:#fff}
+.lesson{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin:14px 0;box-shadow:var(--shadow);overflow:hidden;scroll-margin-top:140px}
+.lesson>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 20px;font-family:var(--serif);font-weight:700;font-size:19px}
+.lesson>summary::-webkit-details-marker{display:none}
+.lesson>summary .ln{width:34px;height:34px;border-radius:9px;background:var(--c-gram);color:#fff;display:grid;place-items:center;font-size:17px;flex:0 0 auto}
+.lesson>summary .meta{margin-left:auto;font-family:var(--sans);font-size:12px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:8px}
+.lesson>summary .chev{transition:transform .25s;color:var(--c-gram)}
+.lesson[open]>summary .chev{transform:rotate(90deg)}
+.lesson[open]>summary{border-bottom:1px solid var(--line);background:var(--c-gram-bg)}
+.lesson .inner{padding:6px 20px 20px}
+.course-block{background:#fbfaf6;border:1px solid var(--line);border-left:4px solid var(--c-gram);border-radius:0 var(--r-s) var(--r-s) 0;padding:12px 16px;margin:12px 0}
+.course-block .lab,.drill-block .lab{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;display:inline-flex;align-items:center;gap:6px;margin-bottom:4px}
+.course-block .lab{color:var(--c-gram)} .drill-block .lab{color:var(--c-write)}
+.drill-block{background:var(--c-write-bg);border:1px solid #ecd6bd;border-radius:var(--r-s);padding:12px 16px;margin:12px 0}
+.eg{font-size:14.5px;margin:3px 0}
+.eg .x{color:var(--bad);font-weight:700} .eg .v{color:var(--good);font-weight:700}
+
+/* Speaking practice CTA + overlay */
+.practice-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:linear-gradient(150deg,#f7ecf3,#efe6ed);border:1px solid #e3cfdd;border-radius:var(--r);padding:18px 20px;margin:14px 0}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--c-speak);color:#fff;border:0;border-radius:11px;font-family:var(--sans);font-weight:700;font-size:16px;padding:13px 22px;cursor:pointer;box-shadow:var(--shadow);transition:transform .12s,filter .18s}
+.btn-primary:hover{filter:brightness(1.07)} .btn-primary:active{transform:scale(.97)}
+.btn-primary:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--c-speak);border:1.5px solid #e3cfdd;border-radius:11px;font-family:var(--sans);font-weight:700;font-size:15px;padding:12px 18px;cursor:pointer;transition:.15s}
+.btn-ghost:hover{background:#faf3f8}
+.btn-ghost:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.mastery{font-size:13px;color:var(--ink2);font-weight:700}
+
+.overlay{position:fixed;inset:0;z-index:200;background:linear-gradient(165deg,#f6f3ec,#f0e7ee 60%,#eaf3f0);display:flex;flex-direction:column;animation:fade .25s}
+.overlay[hidden]{display:none}
+.ov-top{display:flex;align-items:center;gap:14px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.ov-prog{flex:1;height:9px;background:var(--paper2);border-radius:99px;overflow:hidden}
+.ov-prog i{display:block;height:100%;background:var(--c-speak);width:0%;transition:width .35s ease;border-radius:99px}
+.ov-count{font-size:13px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.ov-x{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--ink2)}
+.ov-x:hover{color:var(--ink)} .ov-x:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.ov-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;width:100%;max-width:780px;margin:0 auto;overflow-y:auto}
+.ov-part{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--c-speak);background:#fff;border:1px solid #e3cfdd;padding:5px 14px;border-radius:999px}
+.ov-q{font-family:var(--serif);font-weight:700;font-size:clamp(25px,4.6vw,40px);line-height:1.18;margin:22px 0}
+.ov-tips{display:none;background:#fff;border:1px solid var(--b7line);border-radius:var(--r);padding:16px 18px;text-align:left;font-size:15px;width:100%;animation:fade .3s}
+.ov-tips.show{display:block}
+.ov-tips .h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--b7);margin-bottom:6px}
+.ov-tips .model{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-style:italic;color:var(--ink2)}
+.ov-actions{display:flex;flex-direction:column;gap:12px;width:100%;max-width:520px;margin-top:22px}
+.ov-row{display:flex;gap:12px}
+.ov-reveal{flex:1;background:var(--paper2);border:1px solid var(--line);color:var(--brand);font-family:var(--sans);font-weight:700;font-size:15px;padding:14px;border-radius:12px;cursor:pointer}
+.ov-reveal:hover{background:#e6ded0} .ov-reveal:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.btn-ok,.btn-retry{flex:1;border:0;border-radius:12px;font-family:var(--sans);font-weight:700;font-size:16px;padding:15px;cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .12s,filter .18s}
+.btn-ok{background:var(--good)} .btn-retry{background:var(--c-write)}
+.btn-ok:hover,.btn-retry:hover{filter:brightness(1.06)} .btn-ok:active,.btn-retry:active{transform:scale(.97)}
+.btn-ok:focus-visible,.btn-retry:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.ov-summary{text-align:center;max-width:520px;margin:0 auto}
+.ov-summary .big{font-family:var(--serif);font-size:56px;color:var(--c-speak);line-height:1}
+.ov-hint{font-size:12.5px;color:var(--ink2);margin-top:14px}
+
+footer{max-width:1080px;margin:0 auto;padding:20px 22px 60px;color:var(--ink2);font-size:13px;text-align:center}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto}
+  .flip-in{transition:none}
+}
+@media print{
+  header.top,nav.tabs,.reveal-btn,.flip .hint,.practice-cta,.overlay{display:none !important}
+  .panel,.subpanel,.lesson .inner{display:block !important}
+  .lesson[open]>summary .chev{display:none}
+  .reveal-body{display:block !important}
+  .flip-in{min-height:auto} .flip-face{min-height:auto} .flip-back{display:flex !important;margin-top:6px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <div class="logo">
+      <div class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 3.6 8.3 9 10 5.4-1.7 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div><b>IELTS Band 7 · Studio</b><span>Pack visuel · 72 h · Reading · Listening · Writing · Speaking · Cours</span></div>
+    </div>
+    <div class="ring-wrap" title="Progression sauvegardée dans ce navigateur">
+      <svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle class="bg" cx="22" cy="22" r="18"></circle><circle class="fg" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="113.1" transform="rotate(-90 22 22)"></circle></svg>
+      <div><div class="pct" id="pctTxt">0%</div><div class="lbl">complété</div></div>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Compétences IELTS">
+    <button class="tab" data-c="plan" role="tab" aria-selected="true" aria-controls="p-plan" id="t-plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg>Plan 72h</button>
+    <button class="tab" data-c="read" role="tab" aria-selected="false" aria-controls="p-read" id="t-read"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5 7.5 4.5 4 5v13c3.5-.5 6.5 0 8 1.5 1.5-1.5 4.5-2 8-1.5V5c-3.5-.5-6.5 0-8 1.5Z"/><path d="M12 6.5v13"/></svg>Reading</button>
+    <button class="tab" data-c="listen" role="tab" aria-selected="false" aria-controls="p-listen" id="t-listen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2Z"/><path d="M20 14a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2Z"/></svg>Listening</button>
+    <button class="tab" data-c="write" role="tab" aria-selected="false" aria-controls="p-write" id="t-write"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Writing</button>
+    <button class="tab" data-c="speak" role="tab" aria-selected="false" aria-controls="p-speak" id="t-speak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Speaking</button>
+    <button class="tab" data-c="gram" role="tab" aria-selected="false" aria-controls="p-gram" id="t-gram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>Cours</button>
+    <button class="tab" data-c="lex" role="tab" aria-selected="false" aria-controls="p-lex" id="t-lex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/></svg>Lexique</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ===================== PLAN ===================== -->
+<section class="panel active" id="p-plan" role="tabpanel" aria-labelledby="t-plan">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-plan)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div>
+    <div><h2>Plan de bataille — 72 heures</h2><div class="sub">Flux de chaque bloc : <b>diagnostiquer → corriger → refaire sous chrono.</b> On évite la révision passive.</div></div>
+  </div>
+
+  <div class="grid g4" style="margin-bottom:6px">
+    <div class="stat"><b>30<small style="font-size:16px;color:var(--ink2)">/40</small></b><span>Listening — cible band 7</span></div>
+    <div class="stat"><b>30<small style="font-size:16px;color:var(--ink2)">/40</small></b><span>Academic Reading</span></div>
+    <div class="stat"><b>35<small style="font-size:16px;color:var(--ink2)">/40</small></b><span>General Training Reading</span></div>
+    <div class="stat"><b>7.0</b><span>Overall (moyenne arrondie ½ band)</span></div>
+  </div>
+
+  <div class="tip"><b>Ce que « band 7 » veut vraiment dire</b> (operational command) : tu n'as <b>pas</b> besoin d'être parfait, mais <b>fiable, clair, pertinent et assez précis</b>. Position claire tenue de bout en bout · idées développées (raison + exemple) · 1 idée par paragraphe · quelques items lexicaux moins communs · structures complexes avec erreurs <b>non systématiques</b> · paraphrase efficace · réponses orales développées · prononciation <b>intelligible</b> (l'accent n'est pas le problème).</div>
+
+  <h3><span class="dot plan"></span>Priorité absolue sur 72 h</h3>
+  <div class="grid g2">
+    <div class="card"><h4 style="margin-top:0">🎯 Fort impact (prioritaire)</h4>
+      <ol style="margin-bottom:0"><li><b>Maîtriser le format</b> de chaque module (le test note l'exécution exacte).</li><li><b>Sécuriser Writing Task 2</b> (260–290 mots, thèse + 2 paragraphes développés).</li><li><b>Installer des gabarits</b> souples → lancer toute réponse en &lt; 10 s.</li><li><b>Lever 8–10 erreurs de grammaire</b> récurrentes (→ onglet Cours).</li><li><b>Travailler Reading/Listening par pièges.</b></li></ol>
+    </div>
+    <div class="card" style="border-left:4px solid var(--b6)"><h4 style="margin-top:0">⛔ Les erreurs qui font chuter le score</h4>
+      <ul style="margin-bottom:0"><li>Ne pas répondre à <b>toutes</b> les parties de Task 2</li><li>Oublier l'<b>overview</b> en Task 1 Academic</li><li>Faire de la Task 1 un <b>commentaire personnel</b></li><li>Multiplier les connecteurs sans logique · réciter des phrases apprises</li><li>Confondre <b>False / Not Given</b> · dépasser une limite de mots</li></ul>
+    </div>
+  </div>
+
+  <h3><span class="dot plan"></span>Le planning, jour par jour</h3>
+  <p class="lead">Coche au fur et à mesure — ta progression (anneau en haut) se sauvegarde dans ce navigateur.</p>
+
+  <h4>Jour 1 — Diagnostic &amp; base grammaticale</h4>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Diagnostic</b> : 1 mini Listening + 1 passage Reading + 1 Task 1 + 1 Part 2 enregistrée → identifie 10 erreurs récurrentes &amp; tes 3 freins.</span><span class="meta">90 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Base grammaticale</b> (onglet Cours) : articles, temps, pluriels, accords, phrases complexes → transforme 10 phrases fautives sans aide.</span><span class="meta">75 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Writing Task 1</b> : 2 réponses courtes (Academic visuel ou lettre GT) → overview clair + structure stable.</span><span class="meta">120 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Speaking</b> : Part 1 + Part 2 sur 3 sujets (mode entraînement) → tenir 1 min 45–2 min par cue card.</span><span class="meta">45 min</span></label>
+
+  <h4>Jour 2 — Construction &amp; raffinage</h4>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Reading / Listening par pièges</b> → atteindre 75 % en séries ciblées (TF/NG, Matching, completion).</span><span class="meta">120 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Writing Task 2</b> : 1 essai chronométré (40 min) + réécriture de l'intro et des paragraphes faibles.</span><span class="meta">105 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Speaking complet</b> : mock Part 1/2/3 + auto-audit → réduire « uh/um », augmenter les exemples.</span><span class="meta">75 min</span></label>
+
+  <h4>Jour 3 — Simulation &amp; polissage</h4>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Simulation</b> Listening + Reading + Writing en format réel → valider les temps et la résistance mentale.</span><span class="meta">180 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Réparation finale</b> : refais seulement tes pires types de questions + 1 Task 2 allégée.</span><span class="meta">75 min</span></label>
+  <label class="todo"><input type="checkbox" data-progress><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg></span><span class="txt"><b>Speaking final</b> + prononciation, puis <b>récupération</b> : sommeil, calme, clarté mentale.</span><span class="meta">105 min</span></label>
+
+  <div class="note" style="margin-top:18px">💡 <b>Comment utiliser ce studio :</b> chaque onglet = une compétence (code couleur). <b>Writing</b> est désormais séparé en <b>Task 1 / Task 2</b>. <b>Speaking</b> a un <b>mode entraînement plein écran</b>. <b>Cours</b> = 11 leçons (théorie + exercices). Clique les cartes pour les retourner, réponds aux quiz pour une correction instantanée.</div>
+</section>
+
+<!-- ===================== READING ===================== -->
+<section class="panel" id="p-read" role="tabpanel" aria-labelledby="t-read">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-read)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5 7.5 4.5 4 5v13c3.5-.5 6.5 0 8 1.5 1.5-1.5 4.5-2 8-1.5V5c-3.5-.5-6.5 0-8 1.5Z"/><path d="M12 6.5v13"/></svg></div>
+    <div><h2>Reading</h2><div class="sub">Academic ≈ 30/40 · GT ≈ 35/40 · 40 questions, 60 min · <b>aucun temps de transfert</b> → écris direct sur la feuille-réponse.</div></div>
+  </div>
+
+  <h3><span class="dot read"></span>Skimming vs Scanning</h3>
+  <div class="twin">
+    <div class="col skim"><h4 style="color:var(--c-read)">👁️ Skimming — l'idée générale</h4><p style="margin:0;font-size:14.5px">Lecture <b>rapide</b> (titre, 1ʳᵉ/dernière phrase de chaque §) pour cartographier le texte. Utile au début et pour <i>Matching Headings</i>.</p></div>
+    <div class="col scan"><h4 style="color:var(--c-listen)">🔍 Scanning — l'info précise</h4><p style="margin:0;font-size:14.5px">Balayage pour repérer un <b>mot-clé</b>. Puis <b>intensive reading</b> uniquement dans la zone probable.</p></div>
+  </div>
+
+  <h3><span class="dot read"></span>True / False / Not Given — arbre de décision</h3>
+  <p class="lead"><b>Not Given ≠ False.</b> Base-toi <b>uniquement sur le texte</b>, jamais sur tes connaissances.</p>
+  <div class="tree">
+    <div class="root">L'affirmation de la question…</div>
+    <div class="branches">
+      <div class="leaf t"><div class="cond">…est <b>confirmée</b> par le texte (faits reformulés).</div><div class="out">TRUE</div></div>
+      <div class="leaf f"><div class="cond">…<b>contredit</b> le texte.</div><div class="out">FALSE</div></div>
+      <div class="leaf n"><div class="cond">…n'est <b>ni confirmée ni contredite</b>.</div><div class="out">NOT GIVEN</div></div>
+    </div>
+  </div>
+
+  <h3><span class="dot read"></span>Mini-drill interactif — T / F / NG</h3>
+  <div class="card" style="border-left:4px solid var(--c-read)">
+    <p style="margin-top:0;font-style:italic;background:var(--c-read-bg);padding:12px 15px;border-radius:var(--r-s)">“The Channel Tunnel, opened in 1994, was the most expensive construction project in Europe at the time. Although it was completed a year behind schedule, passenger numbers exceeded early forecasts within a decade. Engineers from several countries collaborated on the design.”</p>
+    <div id="quiz-tfng"></div>
+  </div>
+
+  <h3><span class="dot read"></span>Pièges par type & réflexe correct</h3>
+  <table>
+    <thead><tr><th>Type</th><th>Piège classique</th><th>Réflexe band 7</th></tr></thead>
+    <tbody>
+      <tr><td>TF/NG</td><td>Utiliser ses connaissances générales</td><td>Chercher la <b>preuve textuelle</b> ; sinon = NG</td></tr>
+      <tr><td>Matching Headings</td><td>Tout lire en détail</td><td>Skim → <b>idée centrale</b> / topic sentence</td></tr>
+      <tr><td>Matching Features</td><td>Supposer un ordre linéaire</td><td>Réponses <b>pas forcément dans l'ordre</b></td></tr>
+      <tr><td>Completion</td><td>Inventer une forme de mot</td><td>Mot <b>du texte</b> + fit grammatical + limite de mots</td></tr>
+      <tr><td>Writer's views</td><td>Confondre fait et opinion</td><td>Identifier l'<b>attitude</b> de l'auteur</td></tr>
+    </tbody>
+  </table>
+  <div class="tip"><b>Trics band 7 Reading :</b> ① aucune réponse vide (pas de point négatif). ② Reporte au fil de l'eau. ③ Bloqué &gt; 1,5 min → marque et avance. ④ L'orthographe et le pluriel comptent.</div>
+</section>
+
+<!-- ===================== LISTENING ===================== -->
+<section class="panel" id="p-listen" role="tabpanel" aria-labelledby="t-listen">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-listen)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2Z"/><path d="M20 14a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2Z"/></svg></div>
+    <div><h2>Listening · Compréhension orale</h2><div class="sub">≈ 30/40 · 4 sections (difficulté croissante), 40 questions · <b>une seule écoute</b> · les questions suivent l'ordre de l'audio.</div></div>
+  </div>
+
+  <h3><span class="dot listen"></span>Les 4 sections</h3>
+  <div class="timeline">
+    <div class="stop"><div class="time">Section 1</div><div class="tt">Conversation quotidienne</div><div class="dd">Contexte social. <b>Nombres, noms épelés, adresses.</b></div></div>
+    <div class="stop"><div class="time">Section 2</div><div class="tt">Monologue</div><div class="dd">Annonce/visite. Souvent <b>map labelling</b>.</div></div>
+    <div class="stop"><div class="time">Section 3</div><div class="tt">Discussion académique</div><div class="dd">Étudiants + tuteur. Opinions, choix.</div></div>
+    <div class="stop"><div class="time">Section 4</div><div class="tt">Cours / lecture</div><div class="dd">Le plus dur : pas de pause au milieu.</div></div>
+  </div>
+
+  <h3><span class="dot listen"></span>La méthode « prédire »</h3>
+  <div class="flow hl">
+    <div class="step key"><span class="badge-n">1</span><div class="t">Lis les questions pendant le temps donné</div><div class="d">Souligne les mots-clés.</div></div>
+    <div class="arrow"></div>
+    <div class="step"><span class="badge-n">2</span><div class="t">Prédis le <b>type</b> de réponse</div><div class="d">Nombre ? nom ? lieu ? pluriel ? verbe ?</div></div>
+    <div class="arrow"></div>
+    <div class="step"><span class="badge-n">3</span><div class="t">Écoute les <b>paraphrases</b>, pas les mots exacts</div><div class="d">La réponse est presque toujours reformulée.</div></div>
+    <div class="arrow"></div>
+    <div class="step"><span class="badge-n">4</span><div class="t">Méfie-toi des <b>corrections / négations</b></div><div class="d">« …at 3pm, actually no, 4pm » → la 2ᵉ info.</div></div>
+  </div>
+
+  <h3><span class="dot listen"></span>Mini-drill interactif — prédire la réponse</h3>
+  <div id="quiz-listen"></div>
+
+  <h3><span class="dot listen"></span>Signaux d'écoute (flashcards)</h3>
+  <div class="deck" id="deck-listen"></div>
+
+  <div class="tip"><b>Trics band 7 Listening :</b> ① vérifie la <b>limite de mots</b> avant d'écouter ET avant d'écrire. ② Multiple choice : <b>attends la fin de l'idée</b> (l'orateur peut inverser). ③ Section 4 : garde l'œil sur la question suivante. ④ Anticipe les <b>synonymes</b> ; ne cherche pas le mot exact.</div>
+</section>
+
+<!-- ===================== WRITING (sous-onglets) ===================== -->
+<section class="panel" id="p-write" role="tabpanel" aria-labelledby="t-write">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-write)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+    <div><h2>Writing</h2><div class="sub">60 min au total · <b>Task 2 compte plus que Task 1.</b> Conseil : ~20 min Task 1 puis ~40 min Task 2.</div></div>
+  </div>
+
+  <div class="subtabs" role="tablist" aria-label="Tâches de Writing">
+    <button class="subtab" role="tab" aria-selected="true" data-sub="sw1" id="st-w1"><span class="pin">1</span> Task 1 <span style="font-weight:400;font-size:13px;opacity:.8">· 150+ mots</span></button>
+    <button class="subtab" role="tab" aria-selected="false" data-sub="sw2" id="st-w2"><span class="pin">2</span> Task 2 <span style="font-weight:400;font-size:13px;opacity:.8">· 250+ mots</span></button>
+  </div>
+
+  <!-- ---------- TASK 1 ---------- -->
+  <div class="subpanel active" id="sw1" role="tabpanel" aria-labelledby="st-w1">
+    <div class="note">🎯 <b>Ce que Task 1 évalue :</b> tu <b>sélectionnes les traits clés</b>, donnes un <b>overview clair</b> et évites la description mécanique. <b>Academic</b> = transfert d'information (jamais d'opinion). <b>General</b> = lettre (purpose + tone + format).</div>
+
+    <h3><span class="dot write"></span>Structure Academic — schéma</h3>
+    <div class="flow hl">
+      <div class="step"><span class="badge-n" style="background:var(--c-write)">1</span><div class="t">Introduction</div><div class="d">Paraphrase : type de visuel + ce qu'il montre + période + unités.</div></div>
+      <div class="arrow"></div>
+      <div class="step key"><span class="badge-n">2</span><div class="t">Overview — <b>la clé du band 7</b></div><div class="d">2 traits majeurs, <b>AUCUN chiffre</b>. « Si je ne lis que ça, ai-je compris le message ? »</div></div>
+      <div class="arrow"></div>
+      <div class="step"><span class="badge-n" style="background:var(--c-write)">3</span><div class="t">Détails groupés (1)</div><div class="d">Regroupe par tendance + chiffres clés.</div></div>
+      <div class="arrow"></div>
+      <div class="step"><span class="badge-n" style="background:var(--c-write)">4</span><div class="t">Détails groupés (2)</div><div class="d">Le reste + comparaisons pertinentes.</div></div>
+    </div>
+    <div class="vs">
+      <div class="b6"><span class="h">Overview band 6 (noyé/chiffré)</span>“In 2010, buses were 45% in City A and 50% in City C; in 2020…” <i>(c'est du détail → plafonne TA à 6)</i></div>
+      <div class="b7"><span class="h">Overview band 7 (vrai)</span>“Overall, bus use declined in all three cities, whereas train use increased, especially in City B.” <i>(2 grands mouvements, zéro chiffre)</i></div>
+    </div>
+
+    <h3><span class="dot write"></span>Mini-modèle annoté — Bar chart (band 7 safe)</h3>
+    <div class="legend"><span class="lg-thesis">Paraphrase</span><span class="lg-over">Overview</span><span class="lg-ex">Détail chiffré</span><span class="lg-cx">Comparaison</span></div>
+    <div class="essay">
+      <p><mark class="m-thesis">The bar chart compares the percentage of people who used public transport in three cities in 2010 and 2020.</mark></p>
+      <p><mark class="m-over">Overall, bus use declined in all three places, whereas train use increased, especially in City B.</mark></p>
+      <p><mark class="m-ex">In 2010, buses were the most common means of transport in every city, at around 45% in City A and just over 50% in City C.</mark> By 2020, these figures had fallen noticeably.</p>
+      <p><mark class="m-cx">By contrast, train travel became more popular over the period.</mark> The sharpest rise was seen in City B, where the proportion almost doubled. This suggests that rail transport gained importance while buses became less dominant.</p>
+    </div>
+    <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Pourquoi c'est band 7</button>
+    <div class="reveal-body">Paraphrase simple (pas de copie de la consigne) · <b>overview explicite</b> annoncé par <i>Overall</i> · deux grands mouvements opposés (<i>whereas</i>) · comparaison nette · <b>aucun détail inutile</b> · zéro opinion personnelle.</div>
+
+    <h3><span class="dot write"></span>Gabarits souples par sous-type</h3>
+    <table>
+      <thead><tr><th>Sous-type</th><th>Structure sûre</th><th>Phrases de départ</th></tr></thead>
+      <tbody>
+        <tr><td><b>Academic — graphique/tableau</b></td><td>Intro paraphrasée → Overview → Body 1 tendances majeures → Body 2 détails/comparaisons</td><td><i>The chart illustrates… / Overall, it is clear that… / By contrast… / Meanwhile…</i></td></tr>
+        <tr><td><b>Academic — process / map</b></td><td>Intro → Overview des étapes/changements → 2 paragraphes séquencés (passif utile)</td><td><i>The diagram shows how… / Overall, the process consists of… / Initially… Subsequently… Finally…</i></td></tr>
+        <tr><td><b>General — lettre</b></td><td>Salutation → but clair → bullet 1 → bullet 2 → bullet 3 → formule de fin</td><td><i>I am writing to… / The main reason for my letter is… / I would be grateful if…</i></td></tr>
+      </tbody>
+    </table>
+
+    <h3><span class="dot write"></span>Academic Task 1 — 10 prompts</h3>
+    <div class="grid g2">
+      <div class="prompt"><span class="n">AT1-1</span><span class="badge t-op">Line</span> Consumption of pizza, hamburgers &amp; fish &amp; chips, 1970–2010.</div>
+      <div class="prompt"><span class="n">AT1-2</span><span class="badge t-di">Bar</span> Households with internet access in 5 countries, 2000 vs 2020.</div>
+      <div class="prompt"><span class="n">AT1-3</span><span class="badge t-ad">Pie ×2</span> Energy sources in a country, 1995 vs 2020.</div>
+      <div class="prompt"><span class="n">AT1-4</span><span class="badge t-tw">Table</span> Average monthly spending by age group.</div>
+      <div class="prompt"><span class="n">AT1-5</span><span class="badge t-pb">Process</span> Stages in the production of bottled water.</div>
+      <div class="prompt"><span class="n">AT1-6</span><span class="badge t-pb">Map</span> Town centre in 1990 vs today.</div>
+      <div class="prompt"><span class="n">AT1-7</span><span class="badge t-op">Mixed</span> Population growth (line) + urbanisation (table).</div>
+      <div class="prompt"><span class="n">AT1-8</span><span class="badge t-op">Line</span> International students in 3 countries, 2005–2020.</div>
+      <div class="prompt"><span class="n">AT1-9</span><span class="badge t-di">Bar</span> Reasons men vs women choose a job (%).</div>
+      <div class="prompt"><span class="n">AT1-10</span><span class="badge t-ad">Pie+Bar</span> Household budget + CO₂ per person, 5 countries.</div>
+    </div>
+
+    <h3><span class="dot write"></span>General Training Task 1 — 6 lettres</h3>
+    <div class="grid g2">
+      <div class="card"><span class="badge r-f">Formel</span> <b>GT1-1 Réclamation</b> — hôtel décevant → manager : quand/pourquoi, problèmes, demande.</div>
+      <div class="card"><span class="badge r-s">Semi-formel</span> <b>GT1-2 Demande</b> — congé perso → manager : raison, durée, remplacement.</div>
+      <div class="card"><span class="badge r-i">Informel</span> <b>GT1-3 Invitation</b> — ami à l'étranger : pourquoi, activités, détails pratiques.</div>
+      <div class="card"><span class="badge r-f">Formel</span> <b>GT1-4 Information</b> — cours du soir : contenu/horaires, coût, inscription.</div>
+      <div class="card"><span class="badge r-s">Semi-formel</span> <b>GT1-5 Excuse</b> — RDV manqué : t'excuser, expliquer, reprogrammer.</div>
+      <div class="card"><span class="badge r-i">Informel</span> <b>GT1-6 Remerciement</b> — ami qui t'a aidé : ce qu'il a fait, l'effet, la suite.</div>
+    </div>
+    <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Registres : ouvertures, ton, clôtures</button>
+    <div class="reveal-body">
+      <table><thead><tr><th>&nbsp;</th><th>Formel</th><th>Semi-formel</th><th>Informel</th></tr></thead><tbody>
+      <tr><td><b>Ouverture</b></td><td>Dear Sir or Madam,</td><td>Dear Mr Brown,</td><td>Hi Sam,</td></tr>
+      <tr><td><b>Ton</b></td><td>I am writing to… / I would be grateful if…</td><td>I'm writing to ask…</td><td>Just a quick note to…</td></tr>
+      <tr><td><b>Clôture</b></td><td>Yours faithfully / sincerely</td><td>Best regards,</td><td>Take care, / All the best,</td></tr>
+      </tbody></table>
+      <p style="margin-bottom:0">Erreur band 6 : <b>mélanger</b> les registres. Band 7 = registre <b>cohérent</b>.</p>
+    </div>
+
+    <div class="tip"><b>Trics Task 1 :</b> ① jamais d'opinion (Academic). ② Overview obligatoire, annoncé par <i>Overall</i>. ③ Process/map → <b>voix passive</b> (<i>is filtered, was replaced</i>). ④ Respecte ~20 min : ne déborde pas sur Task 2.</div>
+  </div>
+
+  <!-- ---------- TASK 2 ---------- -->
+  <div class="subpanel" id="sw2" role="tabpanel" aria-labelledby="st-w2">
+    <div class="note">🎯 <b>Ce que Task 2 évalue :</b> tu réponds à <b>toutes les parties</b>, prends <b>position</b>, développes et soutiens. Cible : <b>260–290 mots en 40 min</b>, thèse claire + 2 grands paragraphes + mini-conclusion nette.</div>
+
+    <h3><span class="dot write"></span>Anatomie d'un essai — schéma</h3>
+    <div class="flow hl">
+      <div class="step"><span class="badge-n" style="background:var(--c-write)">1</span><div class="t">Introduction (2 phrases)</div><div class="d"><b>Paraphrase</b> + <b>position claire</b>.</div></div>
+      <div class="arrow"></div>
+      <div class="step key"><span class="badge-n">2</span><div class="t">Corps 1 — 1 idée (PREE)</div><div class="d">Point → Reason → Example → Effect.</div></div>
+      <div class="arrow"></div>
+      <div class="step key"><span class="badge-n">3</span><div class="t">Corps 2 — 1 autre idée (PREE)</div><div class="d">2ᵉ raison ou contre-argument réfuté.</div></div>
+      <div class="arrow"></div>
+      <div class="step"><span class="badge-n" style="background:var(--c-write)">4</span><div class="t">Conclusion</div><div class="d">Reformule la position. <b>Aucune idée nouvelle.</b></div></div>
+    </div>
+
+    <h4>La formule PREE (un paragraphe band 7)</h4>
+    <div class="pree">
+      <div class="bar" style="background:#3a539b"><span class="k">P</span><b>Point</b><span class="x">— phrase-sujet : une idée unique et précise.</span></div>
+      <div class="bar" style="background:#1f7a6b"><span class="k">R</span><b>Reason</b><span class="x">— pourquoi c'est vrai.</span></div>
+      <div class="bar" style="background:#b5652e"><span class="k">E</span><b>Example</b><span class="x">— concret (réel/hypothétique/« in many countries… »).</span></div>
+      <div class="bar" style="background:#8a4078"><span class="k">E</span><b>Effect</b><span class="x">— conséquence / retour à la thèse.</span></div>
+    </div>
+    <div class="vs">
+      <div class="b6"><span class="h">Phrase-sujet band 6</span>“Firstly, education is important for many reasons in society today.” <i>(vague)</i></div>
+      <div class="b7"><span class="h">Phrase-sujet band 7</span>“The strongest argument for free university is that it widens access for talented students from low-income families.” <i>(idée unique, orientée thèse)</i></div>
+    </div>
+
+    <h3><span class="dot write"></span>Gabarits souples par type</h3>
+    <table>
+      <thead><tr><th>Type</th><th>Structure sûre</th><th>Phrases de départ</th></tr></thead>
+      <tbody>
+        <tr><td><b>Opinion</b></td><td>Intro + position → BP1 raison+exemple → BP2 raison+exemple → conclusion</td><td><i>I partly/totally agree that… / The main reason is that… / For instance… / To conclude…</i></td></tr>
+        <tr><td><b>Discussion</b></td><td>Intro reformulation + position → side A → side B → conclusion</td><td><i>While some people argue that…, I believe… / On the one hand… on the other hand…</i></td></tr>
+        <tr><td><b>Problem / Solution</b></td><td>Intro → causes/constat → solutions → conclusion</td><td><i>This issue stems from… / A practical way to address this is…</i></td></tr>
+      </tbody>
+    </table>
+
+    <h3><span class="dot write"></span>Exemple de rédaction annotée — Band 7</h3>
+    <p class="lead">Sujet : <i>“University education should be free for all students. To what extent do you agree?”</i></p>
+    <div class="legend"><span class="lg-thesis">Position</span><span class="lg-topic">Phrase-sujet</span><span class="lg-ex">Exemple</span><span class="lg-link">Connecteur</span><span class="lg-cx">Structure complexe</span><span class="lg-hedge">Hedging</span></div>
+    <div class="essay">
+      <p><mark class="m-link">It is sometimes argued that</mark> higher education <mark class="m-hedge">ought to</mark> be funded entirely by the state. <mark class="m-thesis">While I accept that completely free tuition is difficult to sustain, I largely agree that access to university should not depend on a student's ability to pay.</mark></p>
+      <p><mark class="m-topic">The most compelling reason to make university free is that it widens opportunity.</mark> <mark class="m-cx">When talented young people are deterred by high fees, society loses the doctors, engineers and teachers it needs.</mark> <mark class="m-ex">In many countries, for instance, students from low-income families abandon their studies not through lack of ability but because of debt.</mark> Removing that barrier <mark class="m-hedge">would arguably</mark> produce a more skilled workforce.</p>
+      <p><mark class="m-topic">That said, entirely free education places a heavy burden on public finances.</mark> <mark class="m-cx">If governments were to cover every tuition fee, the money would have to come from higher taxes or cuts elsewhere.</mark> <mark class="m-link">A more balanced approach</mark> might therefore combine free tuition for essential subjects with income-based contributions from higher earners once they graduate.</p>
+      <p><mark class="m-thesis">In conclusion, although the cost cannot be ignored, the benefits of widening access outweigh the drawbacks,</mark> and university education should be made affordable to all rather than reserved for those who can pay.</p>
+    </div>
+    <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Pourquoi ça vaut un band 7</button>
+    <div class="reveal-body">
+      <ul style="margin:0">
+        <li><b>Task Response :</b> position claire dès l'intro, nuancée mais jamais perdue ; chaque corps développe <b>une</b> idée.</li>
+        <li><b>Coherence :</b> avantage → coût → compromis → bilan ; connecteurs justes, pas empilés.</li>
+        <li><b>Lexical Resource :</b> <i>deterred, mobile workforce, income-based contributions</i> ; pas de répétition lourde.</li>
+        <li><b>Grammar :</b> conditionnels (<i>If governments were to…</i>), relatives, passif, nominalisation.</li>
+      </ul>
+    </div>
+
+    <h4>Le même paragraphe : band 6 → band 7</h4>
+    <div class="vs">
+      <div class="b6"><span class="h">Band 6</span>“Free university is good because poor students can study. Many poor students don't go to university because it is expensive. This is a big problem for the society.”</div>
+      <div class="b7"><span class="h">Band 7</span>“The most compelling reason to make university free is that it widens opportunity. When talented young people are deterred by high fees, society loses the professionals it needs.”</div>
+    </div>
+
+    <h3><span class="dot write"></span>20 sujets Task 2 (par type)</h3>
+    <h4><span class="badge t-op">Opinion</span></h4>
+    <div class="prompt"><span class="n">1.</span> University education should be free for all students. Agree or disagree?</div>
+    <div class="prompt"><span class="n">5.</span> Governments should spend on public services rather than the arts. Agree or disagree?</div>
+    <div class="prompt"><span class="n">8.</span> Tourism does more harm than good to the places people visit. Agree or disagree?</div>
+    <div class="prompt"><span class="n">11.</span> Parents should be legally responsible for crimes committed by their young children. Agree or disagree?</div>
+    <div class="prompt"><span class="n">14.</span> Advertising has a negative effect on society and should be more strictly controlled. Agree or disagree?</div>
+    <div class="prompt"><span class="n">17.</span> Unpaid community service should be compulsory in secondary school. Agree or disagree?</div>
+    <div class="prompt"><span class="n">20.</span> Modern technology has made people less able to think for themselves. Agree or disagree?</div>
+    <h4><span class="badge t-di">Discussion</span></h4>
+    <div class="prompt"><span class="n">2.</span> Children: start formal education very early vs later. Discuss both views + opinion.</div>
+    <div class="prompt"><span class="n">7.</span> Reducing crime: longer sentences vs alternatives. Discuss both views + opinion.</div>
+    <div class="prompt"><span class="n">12.</span> Environmental problems: too big for individuals vs individuals matter. Discuss both views.</div>
+    <div class="prompt"><span class="n">18.</span> Energy: renewables vs nuclear. Discuss both views + opinion.</div>
+    <h4><span class="badge t-ad">Advantages / Disadvantages</span></h4>
+    <div class="prompt"><span class="n">3.</span> Working from home rather than in an office. Do the advantages outweigh the disadvantages?</div>
+    <div class="prompt"><span class="n">9.</span> English as a global language of business/education. Do the benefits outweigh the drawbacks?</div>
+    <div class="prompt"><span class="n">15.</span> More people choose to live alone. Positive or negative development?</div>
+    <h4><span class="badge t-pb">Problem–Cause / Solution</span></h4>
+    <div class="prompt"><span class="n">4.</span> Traffic congestion in large cities. Causes and measures?</div>
+    <div class="prompt"><span class="n">10.</span> Young people leave school without life skills (e.g. managing money). Why, and solutions?</div>
+    <div class="prompt"><span class="n">16.</span> Obesity increasingly common among children. Causes and solutions?</div>
+    <h4><span class="badge t-tw">Two-part (direct questions)</span></h4>
+    <div class="prompt"><span class="n">6.</span> Buying online rather than in shops. Why? Positive or negative?</div>
+    <div class="prompt"><span class="n">13.</span> Widening gap between rich and poor. Why, and what problems?</div>
+    <div class="prompt"><span class="n">19.</span> Less time spent with family than in the past. Why, and what effects?</div>
+
+    <h3><span class="dot write"></span>Rubric Task 2 — Band 6 vs Band 7</h3>
+    <table>
+      <thead><tr><th>Critère</th><th>Band 6</th><th>Band 7</th></tr></thead>
+      <tbody>
+      <tr><td><b>Task Response</b></td><td>Position floue ; idées sous-développées ; parties oubliées.</td><td>Position <b>claire et soutenue</b> ; idées développées ; toute la consigne.</td></tr>
+      <tr><td><b>Coherence &amp; Cohesion</b></td><td>Progression mécanique ; connecteurs mal utilisés.</td><td>Progression logique ; 1 idée/paragraphe ; connecteurs justes.</td></tr>
+      <tr><td><b>Lexical Resource</b></td><td>Répétitif ; mots rares avec erreurs notables.</td><td>Items moins communs bien placés ; collocations correctes.</td></tr>
+      <tr><td><b>Grammatical R &amp; A</b></td><td>Complexes = plus d'erreurs.</td><td><b>Variété</b> ; majorité de phrases sans erreur.</td></tr>
+      </tbody>
+    </table>
+    <div class="tip"><b>Trics Task 2 :</b> ① Plan de 5 min (position + 2 idées + 1 exemple chacune). ② Garde 3 min pour relire articles/accord/indénombrables (→ onglet Cours). ③ 260–290 mots. ④ Conclusion = reformulation, zéro idée nouvelle.</div>
+  </div>
+</section>
+
+<!-- ===================== SPEAKING ===================== -->
+<section class="panel" id="p-speak" role="tabpanel" aria-labelledby="t-speak">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-speak)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+    <div><h2>Speaking</h2><div class="sub">11–14 min · 4 critères à poids égal : <b>Fluency &amp; Coherence · Lexical Resource · Grammatical Range · Pronunciation</b>.</div></div>
+  </div>
+
+  <div class="practice-cta">
+    <div style="flex:1;min-width:200px">
+      <h3 style="margin:0 0 4px;font-size:20px">🎤 Mode entraînement — 30 questions</h3>
+      <p style="margin:0;font-size:14.5px;color:var(--ink2)">Une question en plein écran à la fois. Tu réponds à voix haute, tu vois des pistes, puis <b>« Réussi »</b> ou <b>« À retravailler »</b>. Les ratées reviennent en boucle. Ta maîtrise est sauvegardée.</p>
+      <div class="mastery" id="spMastery" style="margin-top:8px"></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <button class="btn-primary" id="spStartAll"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Démarrer (30)</button>
+      <button class="btn-ghost" id="spStartReview"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg> Revoir les non-maîtrisées</button>
+    </div>
+  </div>
+
+  <h3><span class="dot speak"></span>Les 3 parties</h3>
+  <div class="timeline">
+    <div class="stop"><div class="time">Part 1 · 4–5 min</div><div class="tt">Questions familières</div><div class="dd">Réponse directe → raison → mini-exemple. Jamais yes/no seul.</div></div>
+    <div class="stop"><div class="time">Part 2 · 3–4 min</div><div class="tt">Cue card</div><div class="dd">1 min de prépa, parle <b>~2 min</b> seul.</div></div>
+    <div class="stop"><div class="time">Part 3 · 4–5 min</div><div class="tt">Discussion abstraite</div><div class="dd">Généralise et nuance. <b>Ici se gagne le band 7.</b></div></div>
+  </div>
+
+  <h3><span class="dot speak"></span>Structure d'une cue card (Part 2)</h3>
+  <div class="pree">
+    <div class="bar" style="background:#8a4078"><span class="k">①</span><b>Contexte</b><span class="x">— « The [chose] I'd like to talk about is… »</span></div>
+    <div class="bar" style="background:#3a539b"><span class="k">②</span><b>Événement principal</b><span class="x">— développe 2–3 puces du cue card.</span></div>
+    <div class="bar" style="background:#b5652e"><span class="k">③</span><b>Détail / exemple</b><span class="x">— une anecdote concrète.</span></div>
+    <div class="bar" style="background:#1f7a6b"><span class="k">④</span><b>Sentiment / résultat</b><span class="x">— « Looking back, what made it memorable was… »</span></div>
+  </div>
+
+  <h3><span class="dot speak"></span>Band 6 vs Band 7 (même question)</h3>
+  <div class="vs">
+    <div class="b6"><span class="h">Band 6</span>“Yes, people use technology too much. They are always on their phones. It is not good.”</div>
+    <div class="b7"><span class="h">Band 7</span>“To some extent, yes. Many people <b>do seem to</b> rely on their phones for everything — from navigation to remembering appointments — which <b>arguably</b> weakens skills we used to take for granted. <b>That said</b>, I'd hesitate to call it purely negative, since the same tools keep families connected.”</div>
+  </div>
+
+  <h3><span class="dot speak"></span>Boîte à phrases (fluidité & Part 3)</h3>
+  <div class="deck" id="deck-sp-phrases"></div>
+
+  <h3><span class="dot speak"></span>Prononciation & fluidité — à viser tout de suite</h3>
+  <div class="twin">
+    <div class="col do"><h4 style="color:var(--b7)">✓ À faire</h4><ul style="margin:0;font-size:14.5px"><li>Parler en groupes de sens de 4–8 mots</li><li>Insister sur les mots de contenu</li><li>Pauses courtes entre les idées</li><li>Paraphraser si un mot manque</li><li>Garder un débit naturel</li></ul></div>
+    <div class="col dont"><h4 style="color:var(--b6)">✕ À éviter</h4><ul style="margin:0;font-size:14.5px"><li>Débiter mot par mot</li><li>Même stress sur tous les mots</li><li>Remplir chaque silence (uh, um, you know)</li><li>S'arrêter pour « le mot parfait »</li><li>Parler trop vite pour « faire fluide »</li></ul></div>
+  </div>
+
+  <div class="tip"><b>Trics band 7 Speaking :</b> ① <b>Développe</b> toujours (≥ 2 phrases). ② <b>Nuance</b> (it depends, to some extent, arguably). ③ Débit régulier &gt; perfection (l'accent n'est pas noté, l'intelligibilité oui). ④ Varie tes temps dans une même réponse.</div>
+</section>
+
+<!-- ===================== COURS (Grammar) ===================== -->
+<section class="panel" id="p-gram" role="tabpanel" aria-labelledby="t-gram">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-gram)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div>
+    <div><h2>Cours · les bases avancées de l'anglais</h2><div class="sub">11 leçons à la fois <b>cours</b> (explication + règle + exemples) et <b>base d'exercices</b> (drill + quiz corrigé). Band 7 = peu d'erreurs <b>récurrentes</b>, pas zéro erreur.</div></div>
+  </div>
+
+  <p class="lead">Clique une leçon pour la déplier. Chaque leçon : <b>📖 Le cours</b> puis <b>✍️ Entraîne-toi</b>.</p>
+  <div class="toc">
+    <a href="#l1">1 · Articles</a><a href="#l2">2 · Dénombrables / indénombrables</a><a href="#l3">3 · Accord sujet-verbe</a><a href="#l4">4 · Present perfect vs past simple</a><a href="#l5">5 · Conditionnels</a><a href="#l6">6 · Relatives</a><a href="#l7">7 · Phrases complexes</a><a href="#l8">8 · Comparaison &amp; contraste</a><a href="#l9">9 · Passif &amp; nominalisation</a><a href="#l10">10 · Ponctuation</a><a href="#l11">11 · Collocations par fonction</a>
+  </div>
+
+  <!-- L1 -->
+  <details class="lesson" id="l1" open>
+    <summary><span class="ln">1</span> Les articles : a / an / the / Ø <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <p>Trois questions, dans l'ordre :</p>
+        <ol>
+          <li><b>Le nom est-il général / indénombrable ?</b> → <b>Ø</b> (rien). <i>Pollution is a problem. · Education matters.</i></li>
+          <li><b>Est-il précis / déjà connu / unique ?</b> → <b>the</b>. <i>the government, the environment, the internet, the economy.</i></li>
+          <li><b>Dénombrable singulier, nouveau ?</b> → <b>a / an</b> (an + son voyelle). <i>a problem, an engineer, an hour.</i></li>
+        </ol>
+        <p class="eg"><span class="x">✕</span> Government should invest in <span class="x">education system</span>. &nbsp; <span class="v">✓</span> <b>The</b> government should invest in <b>the</b> education system <i>(référence précise)</i>.</p>
+        <p class="eg"><span class="x">✕</span> Pollution is <span class="x">the</span> serious problem. &nbsp; <span class="v">✓</span> Pollution is <b>a</b> serious problem.</p>
+      </div>
+      <div class="tree" style="margin-top:6px"><div class="root" style="background:var(--c-gram)">Quel article ?</div><div class="branches">
+        <div class="leaf"><div class="cond">Général / indénombrable</div><div class="out" style="color:var(--c-gram)">Ø</div></div>
+        <div class="leaf"><div class="cond">Précis / unique / connu</div><div class="out" style="color:var(--c-gram)">the</div></div>
+        <div class="leaf"><div class="cond">Dénombrable singulier nouveau</div><div class="out" style="color:var(--c-gram)">a / an</div></div>
+      </div></div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l1"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Réécris en ajoutant/supprimant a/an/the : <br>1. She is <span class="corr">an</span> engineer at <span class="corr">an</span> international firm. · 2. <span class="corr">Ø</span> Money cannot buy happiness. · 3. He went to <span class="corr">Ø</span> university to study <span class="corr">Ø</span> history. · 4. <span class="corr">The</span> sun rises in <span class="corr">the</span> east. · 5. <span class="corr">Ø</span> Crime is <span class="corr">a</span> serious issue in <span class="corr">Ø</span> big cities.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L2 -->
+  <details class="lesson" id="l2">
+    <summary><span class="ln">2</span> Dénombrables / indénombrables & quantifieurs <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <p>Les <b>indénombrables</b> n'ont pas de pluriel et ne prennent pas « a » : <i>information, advice, evidence, research, knowledge, progress, traffic, equipment, furniture, money, news, behaviour</i>. Pour compter : <i>a piece of information, an item of furniture</i>.</p>
+        <table><thead><tr><th>&nbsp;</th><th>Dénombrable (pluriel)</th><th>Indénombrable</th></tr></thead><tbody>
+          <tr><td>Beaucoup</td><td><b>many</b> people</td><td><b>much</b> information</td></tr>
+          <tr><td>Peu</td><td><b>few / fewer</b> people</td><td><b>little / less</b> money</td></tr>
+          <tr><td>Quantité</td><td>a <b>number</b> of cars</td><td>an <b>amount</b> of water</td></tr>
+        </tbody></table>
+        <p class="eg"><span class="x">✕</span> many <span class="x">informations</span>, <span class="x">less</span> people &nbsp; <span class="v">✓</span> much <b>information</b>, <b>fewer</b> people</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l2"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Classe en C / U puis corrige : <br><span class="corr">much</span> evidence · <span class="corr">fewer</span> cars · a great deal of <span class="corr">advice</span> · <span class="corr">less</span> traffic · <span class="corr">good progress</span> (pas « a good progress ») · <span class="corr">the number of</span> students.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L3 -->
+  <details class="lesson" id="l3">
+    <summary><span class="ln">3</span> L'accord sujet-verbe <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <ul>
+          <li><b>The number of</b> + pluriel = <b>singulier</b> (<i>The number of students <b>has</b> risen</i>). Mais <b>A number of</b> = pluriel (<i>A number of students <b>have</b>…</i>).</li>
+          <li><b>Each / every / everyone / everybody</b> = singulier (<i>Everyone <b>has</b>…</i>).</li>
+          <li><b>There is</b> + singulier / <b>There are</b> + pluriel.</li>
+          <li>Une <b>incise</b> entre le sujet et le verbe ne change pas l'accord (<i>The government, along with charities, <b>is</b>…</i>).</li>
+        </ul>
+        <p class="eg"><span class="x">✕</span> The number of students <span class="x">increase</span>. &nbsp; <span class="v">✓</span> The number of students <b>increases</b>.</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l3"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Corrige : Everyone <span class="corr">has</span> a phone · There <span class="corr">are</span> many reasons · Each of the plans <span class="corr">has</span> flaws · The data <span class="corr">show</span> that prices <span class="corr">have</span> risen.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L4 -->
+  <details class="lesson" id="l4">
+    <summary><span class="ln">4</span> Present perfect vs past simple <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <table><thead><tr><th>Past simple</th><th>Present perfect</th></tr></thead><tbody>
+          <tr><td>Action <b>finie</b>, moment précis</td><td>Lien avec le <b>présent</b>, moment non précisé</td></tr>
+          <tr><td>Marqueurs : <i>yesterday, in 2020, ago, last year</i></td><td>Marqueurs : <i>since, for, already, yet, just, ever, never, so far</i></td></tr>
+          <tr><td><i>I <b>saw</b> her in 2023.</i></td><td><i>I <b>have known</b> her <b>since</b> 2023.</i></td></tr>
+        </tbody></table>
+        <p class="eg"><span class="x">✕</span> I <span class="x">didn't see</span> her since 2023. &nbsp; <span class="v">✓</span> I <b>haven't seen</b> her since 2023.</p>
+        <p><b>Règle d'or :</b> <i>since / for</i> + durée jusqu'à maintenant → present perfect. <i>ago / précis</i> → past simple.</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l4"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Transforme : I <span class="corr">have lived</span> here for five years · She <span class="corr">visited</span> Rome in 2019 · They <span class="corr">have just finished</span> · We <span class="corr">have never been</span> to Asia · He <span class="corr">started</span> two hours ago.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L5 -->
+  <details class="lesson" id="l5">
+    <summary><span class="ln">5</span> Les conditionnels (0/1/2/3) <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <table><thead><tr><th>Type</th><th>Sens</th><th>Si…</th><th>…alors</th></tr></thead><tbody>
+          <tr><td>0</td><td>vérité générale</td><td>présent</td><td>présent</td></tr>
+          <tr><td>1</td><td>réel / futur</td><td>présent</td><td>will + base</td></tr>
+          <tr><td>2</td><td>hypothétique présent</td><td>prétérit</td><td>would + base</td></tr>
+          <tr><td>3</td><td>regret passé</td><td>past perfect</td><td>would have + p.p.</td></tr>
+        </tbody></table>
+        <p class="eg"><span class="v">✓</span> If governments <b>invest</b>, emissions <b>will</b> fall. (1) · If they <b>invested</b> more, it <b>would</b> improve. (2) · If they <b>had acted</b>, it <b>would have been</b> avoided. (3)</p>
+        <p><b>⚠️ Règle absolue :</b> jamais <i>will / would</i> juste après <i>if</i> ou <i>unless</i>.</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l5"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Corrige : If we <span class="corr">recycled</span> more, there <span class="corr">would</span> be less waste · Unless we <span class="corr">act</span> now, it <span class="corr">will</span> get worse · If she <span class="corr">had studied</span>, she <span class="corr">would have passed</span>.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L6 -->
+  <details class="lesson" id="l6">
+    <summary><span class="ln">6</span> Les propositions relatives <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <ul>
+          <li><b>who</b> (personnes) · <b>which</b> (choses) · <b>that</b> (les deux, défini) · <b>whose</b> (possession) · <b>where</b> (lieu).</li>
+          <li><b>Défini (essentiel) → SANS virgule</b> : <i>People <b>who</b> live in cities face higher costs.</i></li>
+          <li><b>Non-défini (en plus) → virgules + which/who</b> (jamais <i>that</i>) : <i>London, <b>which</b> is the capital, attracts tourists.</i></li>
+          <li><b>Relatives réduites</b> (style band 7) : <i>students <b>studying</b> abroad…</i> / <i>policies <b>introduced</b> in 2010…</i></li>
+        </ul>
+        <p class="eg"><span class="x">✕</span> people <span class="x">which</span> live… / the reason <span class="x">why is because</span>… &nbsp; <span class="v">✓</span> people <b>who</b> live… / the reason <b>is that</b>…</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l6"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Ajoute une relative : A doctor is someone <span class="corr">who</span> treats patients · This is the city <span class="corr">where</span> I grew up · The book, <span class="corr">which</span> won a prize, sold millions · Students <span class="corr">whose</span> grades are high…</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L7 -->
+  <details class="lesson" id="l7">
+    <summary><span class="ln">7</span> Phrases complexes & subordination <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <p>Band 6 = phrases courtes juxtaposées. Band 7 = <b>subordination claire</b> avec <i>although, because, while, when, if, since, whereas</i>.</p>
+        <p class="eg"><span class="x">✕</span> Cars are useful. They cause pollution. &nbsp; <span class="v">✓</span> <b>Although</b> cars are useful, they cause significant pollution.</p>
+        <p><b>Ponctuation :</b> subordonnée <b>en tête</b> → virgule. <i><b>Although</b> X, Y.</i> · <i><b>If</b> X, Y.</i> Subordonnée à la fin → souvent pas de virgule. <i>Y because X.</i></p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l7"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Fusionne : <span class="corr">Although</span> the policy was costly, it reduced crime · Many people commute by car <span class="corr">because</span> public transport is unreliable · <span class="corr">While</span> some support the plan, others reject it.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L8 -->
+  <details class="lesson" id="l8">
+    <summary><span class="ln">8</span> Comparaison & contraste <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <ul>
+          <li><b>whereas / while</b> (entre 2 propositions) : <i>City A grew, <b>whereas</b> City B declined.</i></li>
+          <li><b>in contrast / by contrast / on the other hand</b> (début de phrase) : <i>… <b>In contrast</b>, train use rose.</i></li>
+          <li><b>compared with / compared to</b> + nom : <i>Spending rose <b>compared with</b> 2010.</i></li>
+          <li>Comparatifs : <i>higher than, twice as high as, the gap widened, a similar pattern</i>.</li>
+        </ul>
+        <p class="eg"><span class="x">✕</span> because… so… (les deux ensemble) &nbsp; <span class="v">✓</span> une seule structure correcte à la fois.</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l8"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Réécris avec contraste : Bus use fell, <span class="corr">whereas</span> train use rose · <span class="corr">In contrast</span> to 2010, prices doubled · City B followed a <span class="corr">similar pattern</span> · The gap <span class="corr">widened</span> over the decade.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L9 -->
+  <details class="lesson" id="l9">
+    <summary><span class="ln">9</span> Voix passive & nominalisation <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <p><b>Passif</b> (be + participe passé) : agent inconnu/évident, ton objectif, <b>process Task 1</b>. <i>People waste food → Food <b>is wasted</b>.</i></p>
+        <p><b>Nominalisation</b> : transformer un verbe en nom pour densifier le style. <i>The population grew → population <b>growth</b></i>.</p>
+        <div class="vs"><div class="b6"><span class="h">Band 6</span>“The population grew a lot and because of that there were problems.”</div><div class="b7"><span class="h">Band 7</span>“Rapid population <b>growth</b> gave rise to a range of problems.”</div></div>
+        <p><b>Attention :</b> <b>alterne</b> passif/actif et nominal/verbal — n'en abuse pas, sinon le style devient lourd.</p>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l9"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Passif : The policy <span class="corr">was introduced</span> in 2010 · The water <span class="corr">is filtered</span> then bottled. — Nominalise : The government's <span class="corr">decision</span> to invest… · The <span class="corr">increase</span> in pollution…</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L10 -->
+  <details class="lesson" id="l10">
+    <summary><span class="ln">10</span> La ponctuation utile <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <ul>
+          <li><b>Comma splice</b> : deux phrases complètes ne se relient pas par une simple virgule. → <b>; / . / , which</b>. <i>Pollution is rising<b>;</b> this is alarming.</i></li>
+          <li><b>Connecteur en tête</b> → virgule : <i><b>However,</b> … · <b>For example,</b> …</i></li>
+          <li><b>Subordonnée frontée</b> → virgule : <i><b>Although</b> X<b>,</b> Y.</i></li>
+          <li><b>Apostrophe</b> : <i>it's</i> = it is ; <i>its</i> = possessif ; <i>children's</i>, <i>parents'</i>.</li>
+        </ul>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l10"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Drill express (corrigé)</button>
+        <div class="reveal-body">Ponctue : <span class="corr">However,</span> the trend reversed · <span class="corr">Although</span> it rained, we left · <span class="corr">It's</span> clear that <span class="corr">its</span> impact grew · Technology is everywhere<span class="corr">;</span> we must use it wisely.</div>
+      </div>
+    </div>
+  </details>
+
+  <!-- L11 -->
+  <details class="lesson" id="l11">
+    <summary><span class="ln">11</span> Collocations par fonction <span class="meta">📖 + ✍️ <span class="chev">▸</span></span></summary>
+    <div class="inner">
+      <div class="course-block"><span class="lab">📖 Le cours</span>
+        <p>Tu n'as pas besoin d'un vocabulaire « littéraire » : besoin d'un vocabulaire <b>fonctionnel, précis et collocationnellement correct</b>. Classe-le par <b>fonction</b>, pas par thème vague.</p>
+        <table><thead><tr><th>Fonction</th><th>Collocations sûres</th></tr></thead><tbody>
+          <tr><td>Décrire une tendance</td><td>a slight increase · a sharp decline · remain stable · peak at · account for</td></tr>
+          <tr><td>Comparer</td><td>higher than · in contrast to · whereas · the gap widened · a similar pattern</td></tr>
+          <tr><td>Argumenter</td><td>a major factor · play a crucial role · have a negative impact on · lead to · result in</td></tr>
+          <tr><td>Nuancer</td><td>to some extent · in many cases · from a practical perspective · in the long term</td></tr>
+          <tr><td>Donner une solution</td><td>a practical measure · address the issue · reduce the burden · widen access to</td></tr>
+        </tbody></table>
+      </div>
+      <div class="drill-block"><span class="lab">✍️ Entraîne-toi — quiz</span><div id="q-l11"></div>
+        <button class="reveal-btn" data-reveal aria-expanded="false"><span class="chev">▸</span> Plus de collocations (Lexique)</button>
+        <div class="reveal-body">L'onglet <b>Lexique</b> contient les collocations par thème (éducation, environnement, technologie…), les connecteurs, le hedging et le langage de tendance — en flashcards.</div>
+      </div>
+    </div>
+  </details>
+
+  <div class="tip"><b>Trics band 7 Grammar :</b> ① vise 1 relative + 1 conditionnelle + 1 passif + 1 nominalisation par essai. ② Relis <b>uniquement</b> pour articles + accord S-V (80 % des fautes). ③ Tiens un <b>carnet d'erreurs</b> : phrase fautive → correction stable.</div>
+</section>
+
+<!-- ===================== LEXIQUE ===================== -->
+<section class="panel" id="p-lex" role="tabpanel" aria-labelledby="t-lex">
+  <div class="section-head">
+    <div class="ico" style="background:var(--c-lex)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/></svg></div>
+    <div><h2>Lexique · flashcards</h2><div class="sub">Révision active : lis la face, produis la réponse, puis <b>clique pour vérifier</b>. Réemploi <b>juste</b> &gt; accumulation.</div></div>
+  </div>
+  <h3><span class="dot lex"></span>Connecteurs (par fonction)</h3>
+  <div class="deck" id="deck-con"></div>
+  <div class="note">Band 7 ≠ empiler des connecteurs. Un <i>however</i> au bon endroit &gt; <i>Firstly… Moreover… In addition…</i> mécanique.</div>
+  <h3><span class="dot lex"></span>Hedging</h3>
+  <div class="deck" id="deck-hedge"></div>
+  <h3><span class="dot lex"></span>Collocations par thème</h3>
+  <div class="deck" id="deck-coll"></div>
+  <h3><span class="dot lex"></span>Langage de tendance (Task 1)</h3>
+  <div class="deck" id="deck-trend"></div>
+  <h3><span class="dot lex"></span>Paraphrase express</h3>
+  <div class="deck" id="deck-para"></div>
+</section>
+
+</main>
+
+<!-- ===== Speaking practice overlay ===== -->
+<div class="overlay" id="spOverlay" hidden role="dialog" aria-modal="true" aria-label="Entraînement Speaking">
+  <div class="ov-top">
+    <span class="ov-count" id="ovCount">1 / 30</span>
+    <div class="ov-prog"><i id="ovBar"></i></div>
+    <button class="ov-x" id="ovClose" aria-label="Fermer l'entraînement"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="ov-body" id="ovBody"></div>
+</div>
+
+<footer>
+  IELTS Band 7 · Studio — pack visuel. Progression sauvegardée localement (rien n'est envoyé). Imprimable : <span class="kbd">Cmd/Ctrl + P</span> déplie tous les corrigés. · Source intégrée : « Réussir l'IELTS en 3 jours pour viser la bande 7 ». · Objectif : <b>clair, développé, varié, intelligible</b>.
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* ---------- TABS ---------- */
+  var tabs = $$('.tab'), panels = $$('.panel');
+  function selectTab(tab){
+    tabs.forEach(function(t){t.setAttribute('aria-selected', t===tab?'true':'false');});
+    panels.forEach(function(p){p.classList.toggle('active', p.id===tab.getAttribute('aria-controls'));});
+    window.scrollTo({top:0,behavior:'smooth'});
+    try{localStorage.setItem('ielts7_tab', tab.id);}catch(e){}
+  }
+  tabs.forEach(function(tab,i){
+    tab.addEventListener('click', function(){selectTab(tab);});
+    tab.addEventListener('keydown', function(e){
+      var n;
+      if(e.key==='ArrowRight'){n=tabs[(i+1)%tabs.length];}
+      else if(e.key==='ArrowLeft'){n=tabs[(i-1+tabs.length)%tabs.length];}
+      else if(e.key==='Home'){n=tabs[0];} else if(e.key==='End'){n=tabs[tabs.length-1];}
+      if(n){e.preventDefault();n.focus();selectTab(n);}
+    });
+  });
+  try{var savedTab=localStorage.getItem('ielts7_tab'); if(savedTab){var st=document.getElementById(savedTab); if(st)selectTab(st);}}catch(e){}
+
+  /* ---------- SUB-TABS (Writing) ---------- */
+  var subtabs=$$('.subtab');
+  subtabs.forEach(function(s){
+    s.addEventListener('click', function(){
+      subtabs.forEach(function(o){o.setAttribute('aria-selected', o===s?'true':'false');});
+      $$('.subpanel').forEach(function(p){p.classList.toggle('active', p.id===s.dataset.sub);});
+    });
+  });
+
+  /* ---------- REVEAL ---------- */
+  $$('[data-reveal]').forEach(function(btn){
+    var body = btn.nextElementSibling;
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded', String(!open));
+      body.classList.toggle('open', !open);
+    });
+  });
+
+  /* ---------- FLIP CARDS ---------- */
+  document.addEventListener('click', function(e){
+    var f = e.target.closest('.flip'); if(!f) return;
+    f.setAttribute('aria-pressed', String(f.getAttribute('aria-pressed')!=='true'));
+  });
+  function buildDeck(elId, cards, cat){
+    var el = document.getElementById(elId); if(!el) return;
+    cards.forEach(function(c){
+      var b = document.createElement('button');
+      b.className='flip'; b.type='button'; b.setAttribute('aria-pressed','false');
+      b.innerHTML='<div class="flip-in"><div class="flip-face flip-front"><div class="cat">'+(c.cat||cat||'')+'</div><div class="q">'+c.q+'</div><div class="hint">↻ cliquer pour '+(c.verb||'la réponse')+'</div></div><div class="flip-face flip-back"><div class="a">'+c.a+'</div></div></div>';
+      el.appendChild(b);
+    });
+  }
+
+  buildDeck('deck-listen',[
+    {cat:'Contraste',q:'however / although / on the other hand',a:'<b>Changement d\'idée</b> : la réponse est souvent ce qui suit.'},
+    {cat:'Correction',q:'actually / sorry, I mean / let me correct that',a:'Le locuteur <b>se reprend</b> : la 2ᵉ info est la bonne.'},
+    {cat:'Transition',q:'moving on to / now let\'s look at / as for',a:'Changement de sous-thème → souvent la question suivante.'},
+    {cat:'Exemple',q:'for instance / such as / take … for example',a:'Détail illustratif — utile pour completion.'},
+    {cat:'Insistance',q:'the main thing is / what really matters',a:'Information <b>clé</b> à retenir.'},
+    {cat:'Négation piège',q:'not / no longer / hardly / rather than',a:'Inverse le sens : écoute la négation jusqu\'au bout.'}
+  ],'Signal');
+
+  buildDeck('deck-sp-phrases',[
+    {cat:'Gagner 2 s',q:'Ne pas bloquer',a:'That\'s an interesting question. / I haven\'t thought about it in that way before, but…'},
+    {cat:'Opinion',q:'Donner un avis',a:'In general, I\'d say… / From my point of view…'},
+    {cat:'Nuancer',q:'Nuancer',a:'That said… / To some extent… / It depends on…'},
+    {cat:'Exemple',q:'Illustrer',a:'For example… / A good example would be…'},
+    {cat:'Comparer',q:'Passé / présent / futur',a:'Compared with the past… / Nowadays… / In the long term…'},
+    {cat:'Désaccord poli',q:'Être en désaccord',a:'I\'m not so sure about that. / I see what you mean, but…'}
+  ],'Boîte à phrases');
+
+  buildDeck('deck-con',[
+    {cat:'Ajouter',q:'Ajouter une idée',a:'moreover · furthermore · in addition · what is more · not only… but also'},
+    {cat:'Contraster',q:'Opposer',a:'however · nevertheless · on the other hand · whereas · despite (+ nom)'},
+    {cat:'Cause',q:'Exprimer la cause',a:'because · since · as · due to / owing to (+ nom)'},
+    {cat:'Conséquence',q:'Exprimer l\'effet',a:'therefore · consequently · as a result · thus · which means that'},
+    {cat:'Exemplifier',q:'Donner un exemple',a:'for instance · such as · namely · to illustrate this'},
+    {cat:'Concéder',q:'Concéder',a:'admittedly · it is true that… · while it may be argued that…'},
+    {cat:'Conclure',q:'Conclure',a:'in conclusion · to sum up · overall · on balance'},
+    {cat:'Séquencer',q:'Ordonner',a:'initially · subsequently · ultimately'}
+  ],'Connecteur');
+  buildDeck('deck-hedge',[
+    {cat:'Modaux',q:'Atténuer',a:'may · might · could · can'},
+    {cat:'Adverbes',q:'Nuancer',a:'arguably · perhaps · possibly · generally · largely · to some extent'},
+    {cat:'Verbes',q:'Prudence',a:'tend to · appear to · seem to · suggest · indicate'},
+    {cat:'Tournures',q:'Formules',a:'it is likely that · there is a tendency to · one possible explanation is'},
+    {cat:'Trop fort → nuancé',q:'“Technology destroys relationships.”',a:'→ “Technology can, in some cases, weaken face-to-face relationships.”'},
+    {cat:'Trop fort → nuancé',q:'“This will solve the problem completely.”',a:'→ “This may go some way towards solving the problem.”'}
+  ],'Hedging');
+  buildDeck('deck-coll',[
+    {cat:'Éducation',q:'Éducation',a:'acquire knowledge · develop skills · broaden one\'s horizons · academic performance · critical thinking'},
+    {cat:'Environnement',q:'Environnement',a:'carbon footprint · renewable energy · greenhouse gas emissions · sustainable development'},
+    {cat:'Technologie',q:'Technologie',a:'cutting-edge technology · the digital divide · rely heavily on · screen time'},
+    {cat:'Travail',q:'Travail',a:'job satisfaction · work–life balance · career prospects · remote working · a demanding job'},
+    {cat:'Santé',q:'Santé',a:'a balanced diet · a sedentary lifestyle · mental health · raise awareness · life expectancy'},
+    {cat:'Criminalité',q:'Criminalité',a:'deter crime · reoffend · rehabilitate offenders · the root causes of crime · law-abiding citizens'},
+    {cat:'Société',q:'Société',a:'bridge the gap · social cohesion · an ageing population · the cost of living'},
+    {cat:'Gouvernement',q:'Gouvernement',a:'allocate funding · implement a policy · public spending · impose regulations · subsidise'}
+  ],'Collocation');
+  buildDeck('deck-trend',[
+    {cat:'Hausse',q:'Monter',a:'rise · increase · climb · surge · soar · peak (at)'},
+    {cat:'Baisse',q:'Descendre',a:'fall · decline · decrease · drop · plummet · dip'},
+    {cat:'Stable',q:'Rester stable',a:'remain stable/steady · level off · plateau'},
+    {cat:'Intensité',q:'Adverbes de degré',a:'sharply · dramatically · significantly · steadily · gradually · slightly'},
+    {cat:'Nominal',q:'Forme nominale',a:'a sharp rise · a steady decline · a slight dip'},
+    {cat:'Approximer',q:'Approximer',a:'approximately · roughly · just over/under · nearly · around'},
+    {cat:'Comparer',q:'Comparer',a:'twice as high as · the highest/lowest · followed by · compared with · whereas'},
+    {cat:'Proportion',q:'Proportion',a:'account for · make up · represent · a fifth of'}
+  ],'Tendance');
+  buildDeck('deck-para',[
+    {q:'good',a:'beneficial · advantageous · valuable'},
+    {q:'bad',a:'detrimental · harmful · adverse'},
+    {q:'important',a:'crucial · vital · significant · essential'},
+    {q:'a lot of',a:'numerous · a considerable number/amount of'},
+    {q:'children',a:'young people · the younger generation'},
+    {q:'the government',a:'the authorities · policymakers'},
+    {q:'think',a:'argue · maintain · contend · be of the view that'},
+    {q:'cause (v.)',a:'lead to · result in · give rise to · contribute to'}
+  ],'Paraphrase');
+
+  /* ---------- QUIZ ENGINE ---------- */
+  var LET=['A','B','C','D'];
+  function buildQuiz(container, q){
+    var wrap=document.createElement('div'); wrap.className='quiz';
+    wrap.innerHTML='<div class="q">'+(q.tag?'<span class="tagq">'+q.tag+'</span>':'')+q.q+'</div>';
+    var opts=document.createElement('div'); opts.className='opts';
+    var explain=document.createElement('div'); explain.className='explain'; explain.innerHTML=q.explain;
+    q.opts.forEach(function(text,idx){
+      var b=document.createElement('button'); b.type='button'; b.className='opt';
+      b.innerHTML='<span class="mk">'+LET[idx]+'</span><span>'+text+'</span>';
+      b.addEventListener('click', function(){
+        if(opts.dataset.done) return; opts.dataset.done='1';
+        $$('.opt',opts).forEach(function(o){o.disabled=true;});
+        if(idx===q.answer){b.classList.add('correct');}
+        else{b.classList.add('wrong'); $$('.opt',opts)[q.answer].classList.add('correct');}
+        explain.classList.add('show'); updateProgress();
+      });
+      opts.appendChild(b);
+    });
+    wrap.appendChild(opts); wrap.appendChild(explain); container.appendChild(wrap);
+  }
+  function fill(id, arr){var c=document.getElementById(id); if(c) arr.forEach(function(q){buildQuiz(c,q);});}
+
+  fill('quiz-tfng',[
+    {tag:'T / F / NG',q:'1. The Channel Tunnel was finished ahead of schedule.',opts:['True','False','Not Given'],answer:1,explain:'<b>False.</b> Le texte dit « completed <b>a year behind</b> schedule ».'},
+    {tag:'T / F / NG',q:'2. Passenger numbers were higher than early predictions.',opts:['True','False','Not Given'],answer:0,explain:'<b>True.</b> « exceeded early forecasts » = paraphrase de « higher than predictions ».'},
+    {tag:'T / F / NG',q:'3. The tunnel was funded mainly by private investors.',opts:['True','False','Not Given'],answer:2,explain:'<b>Not Given.</b> Le financement n\'est jamais mentionné → NG (≠ False).'}
+  ]);
+  fill('quiz-listen',[
+    {tag:'Prédire le type',q:'Gap: “The library closes at ______ on Saturdays.”',opts:['Un nom de personne','Une heure / un nombre','Un adjectif','Un lieu'],answer:1,explain:'<b>Une heure.</b> « closes at … » appelle un horaire — méfie-toi d\'une correction.'},
+    {tag:'Anticiper le piège',q:'“The meeting is on Tuesday — sorry, I mean Thursday.” The answer is:',opts:['Tuesday','Thursday','Both','Wednesday'],answer:1,explain:'<b>Thursday.</b> Le locuteur se corrige : on prend la version <b>corrigée</b>.'}
+  ]);
+
+  /* Lessons quizzes */
+  fill('q-l1',[{tag:'Articles',q:'Choisis la phrase correcte :',opts:['Pollution is the serious problem and government must protect environment.','Pollution is a serious problem, and governments must protect the environment.'],answer:1,explain:'Indénombrable = Ø (<i>pollution</i>) · dénombrable singulier = <i>a problem</i> · « <b>the</b> environment » est fixe.'}]);
+  fill('q-l2',[{tag:'Indénombrables',q:'Choisis la phrase correcte :',opts:['There are less people and many informations.','There are fewer people and much information.'],answer:1,explain:'<b>fewer</b> + dénombrable (people) · <b>much/Ø</b> + indénombrable (information, jamais au pluriel).'}]);
+  fill('q-l3',[{tag:'Accord S-V',q:'Choisis la forme correcte :',opts:['The number of students have increased.','The number of students has increased.'],answer:1,explain:'« <b>The number of</b> » = sujet singulier → <i>has</i>. (« A number of students <b>have</b>… » serait pluriel.)'}]);
+  fill('q-l4',[{tag:'Temps',q:'Choisis la phrase correcte :',opts:['I didn\'t see her since 2023.','I haven\'t seen her since 2023.'],answer:1,explain:'<i>since</i> + lien avec le présent → <b>present perfect</b> (have/has + p.p.).'}]);
+  fill('q-l5',[{tag:'Conditionnels',q:'Choisis la phrase correcte :',opts:['If governments will invest more, emissions would fall.','If governments invested more, emissions would fall.'],answer:1,explain:'<b>Jamais</b> will/would après <i>if</i>. Type 2 : if + prétérit → would + base.'}]);
+  fill('q-l6',[{tag:'Relatives',q:'Choisis la phrase correcte :',opts:['People which live in cities they have more stress.','People who live in cities tend to have more stress.'],answer:1,explain:'Personnes = <b>who/that</b> ; pas de reprise « they » ; relative définie sans virgule.'}]);
+  fill('q-l7',[{tag:'Subordination',q:'Quelle version est la plus « band 7 » ?',opts:['Cars are useful. They cause pollution.','Although cars are useful, they cause significant pollution.'],answer:1,explain:'Subordination (<i>although</i>) + virgule après la subordonnée frontée = structure complexe contrôlée.'}]);
+  fill('q-l8',[{tag:'Contraste',q:'Choisis la phrase correcte :',opts:['City A grew, in contrast City B declined.','City A grew, whereas City B declined.'],answer:1,explain:'<b>whereas</b> relie deux propositions. <i>In contrast</i> s\'emploie en début de phrase, après un point.'}]);
+  fill('q-l9',[{tag:'Passif',q:'Quelle version convient à un process Task 1 ?',opts:['Workers filter the water and after they put it in bottles.','The water is filtered and then bottled.'],answer:1,explain:'Le <b>passif</b> évite un « workers » inutile et donne un ton objectif, idéal en process.'}]);
+  fill('q-l10',[{tag:'Ponctuation',q:'Quelle version évite le comma splice ?',opts:['Pollution is increasing, this is a serious concern.','Pollution is increasing; this is a serious concern.'],answer:1,explain:'Deux phrases complètes → <b>; / . / , which</b>, pas une simple virgule.'}]);
+  fill('q-l11',[{tag:'Collocations',q:'Choisis la collocation correcte :',opts:['Schools should make critical thinking and the figure augmented.','Schools should develop critical thinking, and the figure rose sharply.'],answer:1,explain:'<b>develop</b> critical thinking · <b>rose sharply</b> (pas « augmented »). Les collocations justes = signal de LR.'}]);
+
+  /* ---------- SPEAKING PRACTICE (full-screen) ---------- */
+  var SP=[
+    {p:'Part 1',q:'Do you work, or are you a student?',a:'Réponse directe + 1 détail : « I\'m studying X, and what I enjoy most is… »'},
+    {p:'Part 1',q:'What do you enjoy most about your job or studies?',a:'Une raison concrète + exemple : « the variety — no two days are the same. »'},
+    {p:'Part 1',q:'Where is your hometown and what is it like?',a:'Situe + 1 adjectif vivant : « a lively coastal town, known for… »'},
+    {p:'Part 1',q:'What is the best thing about living there?',a:'Opinion + raison : « probably the sense of community. »'},
+    {p:'Part 1',q:'How do you usually spend your weekends?',a:'Varie les temps : « I tend to… but last weekend I… »'},
+    {p:'Part 1',q:'Do you prefer spending time indoors or outdoors? Why?',a:'Préfère + justifie + nuance : « outdoors, though it depends on the season. »'},
+    {p:'Part 1',q:'How often do you use the internet, and what for?',a:'Fréquence + usages : « constantly — for studying, keeping in touch and… »'},
+    {p:'Part 1',q:'What kind of music do you enjoy?',a:'Genre + raison émotionnelle : « it helps me unwind. »'},
+    {p:'Part 1',q:'Do you like cooking? Why or why not?',a:'Oui/non + développe : « I do — I find it relaxing after a long day. »'},
+    {p:'Part 1',q:'What sort of weather do you like best?',a:'Préf + image : « crisp autumn days — cool but sunny. »'},
+    {p:'Part 1',q:'Did you enjoy reading as a child?',a:'Passé + détail : « I did — I\'d get lost in adventure stories. »'},
+    {p:'Part 1',q:'How do you usually get around your city?',a:'Moyen + raison : « mainly by bike — quicker than the bus. »'},
+    {p:'Part 2',q:'Describe a skill you would like to learn.',a:'what · why · how you\'d learn it · why useful. Structure : contexte → événement → détail → sentiment.',m:'I\'d like to learn to play the guitar. I\'ve always been drawn to live music, and being able to play would let me unwind and join friends who already play…'},
+    {p:'Part 2',q:'Describe a person who has influenced you.',a:'who · how you know them · what they did · why. Une anecdote précise.',m:'I\'d like to talk about a teacher who had a big influence on me. He taught history through stories rather than dates. One lesson on the Industrial Revolution completely changed how I saw the subject…'},
+    {p:'Part 2',q:'Describe a memorable journey you have taken.',a:'where · who with · what happened · why memorable. Passé narratif + sentiment.',m:'I\'d like to describe a road trip along the coast with two close friends. What made it memorable was an unplanned stop where we watched the sunset for an hour…'},
+    {p:'Part 2',q:'Describe a piece of technology you find useful.',a:'what · how/when you use it · why. Usage concret quotidien.',m:'The piece of technology I rely on most is my smartphone — not for social media, but for navigation, notes and staying organised throughout the day…'},
+    {p:'Part 2',q:'Describe a time you helped someone.',a:'who · when · how · how you felt. Anecdote + émotion finale.',m:'I\'d like to talk about a time I helped a classmate prepare for an exam. We studied together for a week, and seeing them pass was genuinely rewarding…'},
+    {p:'Part 2',q:'Describe a place you would like to visit in the future.',a:'where · how you know it · what you\'d do · why. Conditionnel : « I\'d love to… because… »',m:'A place I\'d love to visit is Japan. I\'ve read so much about how tradition and technology coexist there, and I\'d spend my time exploring small towns rather than just cities…'},
+    {p:'Part 3',q:'Why do you think some skills are harder to learn than others?',a:'Opinion + raison + contraste : « it often comes down to… whereas… »'},
+    {p:'Part 3',q:'Should schools place more emphasis on practical skills?',a:'Position nuancée + exemple : « arguably yes — things like budgeting… »'},
+    {p:'Part 3',q:'In what ways can parents influence their children\'s choices?',a:'Plusieurs voies : « through example more than instruction… »'},
+    {p:'Part 3',q:'Do you think celebrities have too much influence on young people?',a:'« to some extent » + exemple + limite.'},
+    {p:'Part 3',q:'How has tourism changed in your country over recent decades?',a:'Passé→présent : « it used to be… whereas now… »'},
+    {p:'Part 3',q:'What are the main benefits of travelling to other countries?',a:'2 bénéfices développés : exposure to other cultures, independence.'},
+    {p:'Part 3',q:'How has technology changed the way people communicate?',a:'Avantage + revers : « instant, yet arguably more superficial. »'},
+    {p:'Part 3',q:'Do you think people rely too heavily on technology nowadays?',a:'Voir le modèle band 7 : nuance + exemples + contraste « that said… ».'},
+    {p:'Part 3',q:'Why do some people choose to volunteer to help others?',a:'Motivations variées : altruism, purpose, social connection.'},
+    {p:'Part 3',q:'Should governments do more to support people in need?',a:'Position + comment : « through targeted support rather than… »'},
+    {p:'Part 3',q:'Why do some cities attract far more tourists than others?',a:'Facteurs : heritage, marketing, accessibility, climate.'},
+    {p:'Part 3',q:'How do you imagine cities will change in the future?',a:'Conditionnel/futur : « they\'re likely to become greener and more… »'}
+  ];
+  var TOTAL=SP.length;
+
+  var mastered={};
+  try{mastered=JSON.parse(localStorage.getItem('ielts7_sp_mastered')||'{}');}catch(e){}
+  function masteredCount(){var n=0; for(var k in mastered){if(mastered[k])n++;} return n;}
+  function saveMastered(){try{localStorage.setItem('ielts7_sp_mastered', JSON.stringify(mastered));}catch(e){} renderMastery(); updateProgress();}
+  function renderMastery(){
+    var el=$('#spMastery'); if(el) el.textContent='Maîtrisées : '+masteredCount()+' / '+TOTAL;
+    var rb=$('#spStartReview'); if(rb){var left=TOTAL-masteredCount(); rb.style.display=left>0&&left<TOTAL?'inline-flex':'none';}
+  }
+
+  var ov=$('#spOverlay'), ovBody=$('#ovBody'), ovBar=$('#ovBar'), ovCount=$('#ovCount');
+  var queue=[], sessionTotal=0, sessionMastered=0, lastFocus=null;
+
+  function openOverlay(list){
+    if(!list.length){return;}
+    queue=list.slice(); sessionTotal=list.length; sessionMastered=0;
+    lastFocus=document.activeElement;
+    ov.hidden=false; document.body.style.overflow='hidden';
+    renderCard();
+  }
+  function closeOverlay(){
+    ov.hidden=true; document.body.style.overflow='';
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  function setBar(){
+    var done=sessionTotal-queue.length;
+    ovBar.style.width=(sessionTotal? Math.round(done/sessionTotal*100):0)+'%';
+    ovCount.textContent=(done+1<=sessionTotal? (done+1):sessionTotal)+' / '+sessionTotal+'  ·  ✓ '+sessionMastered;
+  }
+  function renderCard(){
+    if(!queue.length){renderSummary(); return;}
+    setBar();
+    var idx=queue[0], item=SP[idx];
+    ovBody.innerHTML=
+      '<span class="ov-part">'+item.p+'</span>'+
+      '<div class="ov-q">'+item.q+'</div>'+
+      '<div class="ov-tips" id="ovTips"><div class="h">Pistes de réponse</div>'+item.a+(item.m?'<div class="model">« '+item.m+' »</div>':'')+'</div>'+
+      '<div class="ov-actions">'+
+        '<button class="ov-reveal" id="ovReveal">💡 Voir des pistes de réponse</button>'+
+        '<div class="ov-row">'+
+          '<button class="btn-retry" id="ovRetry">↻ À retravailler</button>'+
+          '<button class="btn-ok" id="ovOk">✓ Réussi</button>'+
+        '</div>'+
+      '</div>';
+    $('#ovReveal').addEventListener('click', function(){$('#ovTips').classList.add('show'); this.style.display='none';});
+    $('#ovOk').addEventListener('click', function(){
+      mastered[idx]=true; saveMastered(); sessionMastered++;
+      queue.shift(); renderCard();
+    });
+    $('#ovRetry').addEventListener('click', function(){
+      mastered[idx]=false; saveMastered();
+      var first=queue.shift(); queue.push(first); // revient en boucle
+      renderCard();
+    });
+    $('#ovOk').focus();
+  }
+  function renderSummary(){
+    ovBar.style.width='100%'; ovCount.textContent=sessionTotal+' / '+sessionTotal;
+    ovBody.innerHTML='<div class="ov-summary">'+
+      '<div class="big">✓</div>'+
+      '<h2 style="font-size:30px;margin:10px 0 4px">Session terminée&nbsp;!</h2>'+
+      '<p class="lead" style="margin:0">Tu as marqué <b>'+sessionMastered+'</b> question(s) comme réussies cette session.<br>Total maîtrisées : <b>'+masteredCount()+' / '+TOTAL+'</b>.</p>'+
+      '<div class="ov-actions"><div class="ov-row">'+
+        '<button class="btn-retry" id="ovReplayAll">↻ Tout refaire</button>'+
+        '<button class="btn-ok" id="ovReplayLeft">Revoir les non-maîtrisées</button>'+
+      '</div><button class="ov-reveal" id="ovDone">Fermer</button></div>'+
+      '<p class="ov-hint">Astuce : refais régulièrement les « non-maîtrisées » jusqu\'à 30/30.</p>'+
+      '</div>';
+    $('#ovReplayAll').addEventListener('click', function(){openOverlay(allIdx());});
+    var leftBtn=$('#ovReplayLeft'); var left=notMasteredIdx();
+    if(left.length){leftBtn.addEventListener('click', function(){openOverlay(left);});}
+    else{leftBtn.textContent='🎉 Tout est maîtrisé'; leftBtn.disabled=true; leftBtn.style.opacity=.7;}
+    $('#ovDone').addEventListener('click', closeOverlay);
+    $('#ovReplayAll').focus();
+  }
+  function allIdx(){return SP.map(function(_,i){return i;});}
+  function notMasteredIdx(){return allIdx().filter(function(i){return !mastered[i];});}
+
+  $('#spStartAll').addEventListener('click', function(){openOverlay(allIdx());});
+  $('#spStartReview').addEventListener('click', function(){var l=notMasteredIdx(); openOverlay(l.length?l:allIdx());});
+  $('#ovClose').addEventListener('click', closeOverlay);
+  document.addEventListener('keydown', function(e){
+    if(ov.hidden) return;
+    if(e.key==='Escape'){closeOverlay();}
+    else if(e.key==='1'){var r=$('#ovRetry'); if(r)r.click();}
+    else if(e.key==='2'){var o=$('#ovOk'); if(o)o.click();}
+    else if(e.key.toLowerCase()==='r'){var rv=$('#ovReveal'); if(rv&&rv.style.display!=='none')rv.click();}
+  });
+  renderMastery();
+
+  /* ---------- PROGRESS RING ---------- */
+  var ring=$('.ring .fg'), pctTxt=$('#pctTxt'); var CIRC=2*Math.PI*18;
+  if(ring) ring.setAttribute('stroke-dasharray', CIRC.toFixed(1));
+  function quizDone(){return $$('.opts').filter(function(o){return o.dataset.done;}).length;}
+  function quizTotal(){return $$('.opts').length;}
+  function updateProgress(){
+    var checks=$$('input[data-progress]');
+    var done=checks.filter(function(c){return c.checked;}).length + quizDone() + masteredCount();
+    var total=checks.length + quizTotal() + TOTAL;
+    var pct=total?Math.round(done/total*100):0;
+    if(ring) ring.setAttribute('stroke-dashoffset',(CIRC*(1-pct/100)).toFixed(1));
+    if(pctTxt) pctTxt.textContent=pct+'%';
+  }
+  var saved={}; try{saved=JSON.parse(localStorage.getItem('ielts7_done')||'{}');}catch(e){}
+  $$('input[data-progress]').forEach(function(c,i){
+    c.dataset.k='c'+i; if(saved[c.dataset.k])c.checked=true;
+    c.addEventListener('change', function(){saved[c.dataset.k]=c.checked; try{localStorage.setItem('ielts7_done',JSON.stringify(saved));}catch(e){} updateProgress();});
+  });
+  updateProgress();
+
+  /* open lesson when TOC anchor clicked */
+  $$('.toc a').forEach(function(a){
+    a.addEventListener('click', function(){var t=document.querySelector(a.getAttribute('href')); if(t&&t.tagName==='DETAILS')t.open=true;});
+  });
+})();
+</script>
+</body>
+</html>
